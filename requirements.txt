@@ -1,0 +1,21 @@
+# Python 3.9+. One environment runs everything, including the fine-tuned RiverScope models.
+torch==2.6.0
+torchvision==0.21.0
+segmentation-models-pytorch==0.5.0
+satlaspretrain-models==0.3.1
+pytorch-lightning==2.5.1
+loguru==0.7.3
+numpy==1.26.3
+pandas==2.3.3
+scipy==1.13.1
+scikit-image==0.24.0
+rasterio==1.4.3
+affine==3.0.1
+geopandas==1.0.1
+shapely==2.0.7
+pyproj==3.6.1
+h5py==3.14.0
+matplotlib==3.9.4
+requests==2.32.5
+openpyxl==3.1.5
+pyarrow==21.0.0

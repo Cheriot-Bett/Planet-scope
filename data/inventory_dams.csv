@@ -1,0 +1,1025 @@
+OID,Site_ID,Site_Name,Feature_Type,Dam_Name,Village_Name,Admin_Name_1,Admin_Name_2,Latitude,Longitude,Shape_Area,Volume_est_m3,Dam_Shape,Geomembrane,Silt_Trap,Fence_Exists,Embankment_Condition,Land_Cover_Type
+2131,3064.0,2131_Maroodi Jeex.png,Dam, , ,Sool,Caynabo,9.70592999586444,43.4879228098307,8499.150542,13471.15361,Irregular,No,No,No,Good,Agriculture
+2161,3588.0,2161_Maroodi Jeex.png,Dam, , ,,,9.57891706227093,43.5255722188646,4966.237842,7871.48698,Irregular,No,No,No,Poor,Agriculture
+229,233.0,229_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59738945981279,43.4310055837084,4280.174774,6784.077017,Irregular,No,No,No,Poor,Mix-Use
+412,416.0,412_Maroodi Jeex.png,Dam, , ,,,9.53072520975273,43.7005364088449,7675.112391,12165.05314,Irregular,No,No,No,Poor,Agriculture
+2090,2941.0,2090_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.48623565278744,43.4335163758335,2553.22726,4046.865208,Irregular,No,No,No,Nonexistent,Agriculture
+195,199.0,195_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.45077666062137,43.441035852806,3478.744789,5513.81049,Irregular,No,No,No,Poor,Rangeland
+1475,2038.0,1475_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.44598225052319,43.49720331603,4747.05042,7524.074915,Irregular,No,No,No,Nonexistent,Agriculture
+194,198.0,194_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.44931686163934,43.4406379649474,4588.025897,7272.021047,Irregular,No,No,No,Poor,Agriculture
+1459,1550.0,1459_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.5243563665764,43.5872521864985,3084.323546,4888.65282,Irregular,No,No,No,Poor,Agriculture
+2147,3153.0,2147_Maroodi Jeex.png,Dam, , ,,,9.63724058530468,43.6093026174357,10502.47344,16646.4204,Irregular,No,No,No,Good,Agriculture
+1480,2090.0,1480_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.42088377054177,43.481424837552,1993.935004,3160.386981,Irregular,No,No,No,Poor,Agriculture
+146,150.0,146_Maroodi Jeex.png,Dam,Geedbalaadh 2,Geedbalaadh 2,Woqooyi Galbeed,Gabiley,9.49243022858066,43.4367434682069,8848.337734,14024.61531,Irregular,No,No,No,Poor,Rangeland
+114,118.0,114_Unknown.png,Dam, , ,,,9.60327679112422,43.3286415886599,49641.62037,78681.96829,Irregular,No,No,No,Poor,Urban
+244,248.0,244_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.3855684539558,43.5131780832466,13672.1932,21670.42622,Irregular,No,No,No,Poor,Rangeland
+231,235.0,231_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59427225832511,43.4301527604222,4493.046518,7121.478731,Irregular,Yes,No,No,Poor,Mix-Use
+2089,2936.0,2089_Unknown.png,Dam, , ,Togdheer,Oodweyne,9.27030643824064,43.7305728859288,10300.43787,16326.19403,Irregular,No,No,No,Nonexistent,Rangeland
+2132,3134.0,2132_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.70472182618982,43.4880777577023,10103.05775,16013.34653,Regular,No,Yes,No,Poor,Agriculture
+192,196.0,192_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.50059010245168,43.4415924938576,2321.573623,3679.694192,Regular,No,No,No,Poor,Agriculture
+1517,2159.0,1517_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53924581685105,43.7941625586882,16111.18696,25536.23133,Irregular,No,No,No,Nonexistent,Agriculture
+145,149.0,145_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4899055939218,43.4366804691975,9702.112462,15377.84825,Irregular,No,No,No,Poor,Rangeland
+556,570.0,556_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.15204155135482,43.8493274552171,3510.726084,5564.500843,Irregular,No,No,No,Poor,Rangeland
+524,530.0,524_Maroodi Jeex.png,Dam,Cadaroosh,Cadaroosh - Dam 1,Woqooyi Galbeed,Gabiley,9.35289414977178,43.764772022102,22347.5583,35420.87991,Irregular,No,No,No,Poor,Rangeland
+1518,2160.0,1518_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54070704546426,43.7941084331146,3766.889679,5970.520141,Irregular,No,No,No,Nonexistent,Agriculture
+277,292.0,277_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41813665168113,43.6014506028634,9242.889283,14649.97951,Irregular,No,No,No,Poor,Rangeland
+49,53.0,49_Awdal.png,Dam, , ,Awdal,Boorama,9.72228726929089,43.2843603705591,11846.27361,18776.34367,Irregular,No,No,No,Poor,Rangeland
+276,291.0,276_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41393650407425,43.6003492928278,18288.24891,28986.87452,Irregular,No,No,No,Poor,Rangeland
+933,1278.0,933_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.714873813641,44.474854281308,5018.534642,7954.377408,Regular,Yes,No,No,Poor,Mix-Use
+1460,1654.0,1460_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.52129687395089,43.5903062148359,2576.938896,4084.448151,Irregular,No,No,No,Poor,Agriculture
+127,131.0,127_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55189949127457,43.416466667055,5903.306882,9356.741409,Irregular,No,No,No,Poor,Rangeland
+232,236.0,232_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.56956440815465,43.3789346579609,4283.100997,6788.71508,Irregular,No,No,No,Poor,Mix-Use
+1469,1728.0,1469_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.52801903691713,43.4488709756209,6296.081505,9979.289186,Irregular,No,No,No,Poor,Agriculture
+929,1193.0,929_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.65991534549156,44.4841276802415,7676.89117,12167.8725,Regular,Yes,No,Yes,Poor,Rangeland
+523,527.0,523_Maroodi Jeex.png,Dam,Cadaroosh,Cadaroosh - Dam,Woqooyi Galbeed,Hargeysa,9.35169766055157,43.7638877466369,13546.06704,21470.51626,Irregular,No,No,No,Poor,Rangeland
+1468,1727.0,1468_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.52327089523254,43.4464397758627,7315.040009,11594.33841,Irregular,No,No,No,Poor,Agriculture
+109,113.0,109_Maroodi Jeex.png,Dam, , ,,,9.65153682096831,43.4599629964051,2674.899707,4239.716035,Irregular,No,No,No,Poor,Mix-Use
+746,769.0,746_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.1335793496366,44.6353588019308,10213.35153,16188.16217,Regular,Yes,Yes,Yes,Poor,Rangeland
+117,121.0,117_Unknown.png,Dam, , ,,,9.60176430351834,43.3316114927516,32926.5451,52188.57399,Irregular,No,No,No,Poor,Urban
+2097,3054.0,2097_Maroodi Jeex.png,Dam, , ,Sool,Caynabo,9.57375791834571,43.6997424471944,3420.783104,5421.94122,Irregular,No,No,No,Nonexistent,Agriculture
+558,571.0,558_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.14915993977663,43.8526146312833,27523.28304,43624.40363,Irregular,No,No,No,Poor,Rangeland
+3488,,3488_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.1558668038394,43.8575810760026,3120.895734,4946.619739,Regular,No,No,No,Poor,Agriculture
+160,164.0,160_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4865021474775,43.4219211470998,3106.240674,4923.391469,Irregular,No,No,No,Poor,Rangeland
+234,238.0,234_Maroodi Jeex.png,Dam, , ,,,9.5721859629985,43.3779427532055,3689.820461,5848.365431,Irregular,No,No,No,Poor,Mix-Use
+937,1337.0,937_Maroodi Jeex.png,Dam, , ,Sool,Caynabo,9.73935398271961,44.41516222988,7868.205266,12471.10535,Irregular,No,No,No,Nonexistent,Rangeland
+2091,2973.0,2091_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.57324231441834,43.4082230601792,435.0182413,689.5039125,Irregular,No,No,No,Poor,Urban
+338,342.0,338_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.42331700305886,43.5639462299402,2358.333993,3737.959379,Irregular,No,No,No,Poor,Agriculture
+416,420.0,416_Unknown.png,Dam, , ,,,9.35813214810062,43.5999646694523,12404.53688,19661.19095,Irregular,No,No,No,Poor,Agriculture
+233,237.0,233_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57065745960425,43.3782157822749,825.1636672,1307.884413,Irregular,No,No,No,Poor,Mix-Use
+1381,1465.0,1381_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48706838309045,43.7055436932218,4423.314357,7010.953256,Regular,No,No,No,Poor,Rangeland
+183,187.0,183_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.51953155657649,43.4506375816358,23635.14374,37461.70283,Regular,No,No,No,Poor,Agriculture
+932,1277.0,932_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.60092156431704,44.3920229620414,61353.91591,97245.95672,Regular,Yes,Yes,Unsure,Poor,Rangeland
+1789,2213.0,1789_Maroodi Jeex.png,Dam, , ,,,8.92784966342306,44.6448398644414,4560.202853,7227.921522,Irregular,No,No,No,Nonexistent,Rangeland
+258,262.0,258_Maroodi Jeex.png,Dam, , ,,,9.43211585790048,43.4754239005386,7198.655949,11409.86968,Irregular,No,No,No,Poor,Rangeland
+522,526.0,522_Maroodi Jeex.png,Dam,Cadaroosh,Cadaroosh - Dam 2,,,9.34884716027319,43.7636139712869,6845.098439,10849.48103,Irregular,No,No,No,Poor,Rangeland
+315,319.0,315_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4793650585585,43.5003142012563,4434.681872,7028.970767,Irregular,No,No,No,Poor,Agriculture
+325,329.0,325_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43519466366609,43.5609520424559,5113.13354,8104.316661,Irregular,No,No,No,Poor,Agriculture
+53,57.0,53_Awdal.png,Dam, , ,Awdal,Boorama,9.7265577045067,43.2839636220492,1320.565535,2093.096373,Irregular,No,No,No,Poor,Mix-Use
+1467,1726.0,1467_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.51148615440252,43.4433323502801,10819.27461,17148.55026,Irregular,No,No,No,Nonexistent,Agriculture
+411,415.0,411_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.53405081814224,43.7037721135298,7972.826199,12636.92953,Irregular,No,No,No,Poor,Agriculture
+611,616.0,611_Maroodi Jeex.png,Dam,Salaxley dam,Salaxley - SL Govt,Woqooyi Galbeed,Hargeysa,9.01029177195045,44.2093779348978,20972.7083,33241.74266,Regular,Yes,Yes,Yes,Good,Urban
+606,613.0,606_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.04092991160675,44.1033341174292,8227.446515,13040.50273,Irregular,No,No,No,Poor,Rangeland
+1464,1696.0,1464_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.51479979902634,43.4636028291893,10433.44658,16537.01283,Irregular,No,No,No,Nonexistent,Agriculture
+254,259.0,254_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.42793897863536,43.5085677415606,3700.378307,5865.099617,Irregular,No,No,No,Poor,Rangeland
+139,143.0,139_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.51487005396393,43.4193487491795,2565.569221,4066.427216,Irregular,No,No,No,Poor,Rangeland
+2023,2238.0,2023_Maroodi Jeex.png,Dam, , ,,,8.9033101619593,44.3019184208891,3126.706367,4955.829592,Irregular,No,No,No,Nonexistent,Rangeland
+433,437.0,433_Maroodi Jeex.png,Dam, , ,,,8.92224468997508,44.5316159561882,3836.5751,6080.971533,Regular,Yes,Yes,Yes,Good,Rangeland
+604,612.0,604_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.05974315399608,44.0642470410795,18378.7144,29130.26233,Regular,Yes,Yes,Yes,Good,Rangeland
+1465,1700.0,1465_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.5171977943981,43.4812604091337,3166.143335,5018.337187,Irregular,No,No,No,Nonexistent,Agriculture
+2214,,2214_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.5180011755506,43.4830291055795,397.7205353,630.3870484,Irregular,No,No,No,Nonexistent,Agriculture
+2159,3253.0,2159_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.38969086433089,43.5164828048421,6369.499101,10095.65608,Irregular,No,No,No,Nonexistent,Urban
+1458,1549.0,1458_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.50144318190579,43.5896229642314,3145.980132,4986.378509,Irregular,No,No,No,Poor,Agriculture
+930,1218.0,930_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.65551340512482,44.4834283375334,13385.83273,21216.54488,Irregular,No,No,No,Nonexistent,Rangeland
+291,295.0,291_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.44211690612768,43.4858937328928,2449.791379,3882.919336,Irregular,No,No,No,Poor,Rangeland
+317,321.0,317_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43753998881281,43.5173368522528,2350.251578,3725.148751,Irregular,No,No,No,Poor,Agriculture
+1453,1544.0,1453_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55572752078064,43.5409642952474,7758.941465,12297.92222,Irregular,No,No,No,Poor,Agriculture
+123,127.0,123_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62305442903895,43.3406349788113,26504.04773,42008.91565,Irregular,No,No,No,Poor,Mix-Use
+934,1327.0,934_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.7142493487065,44.4729442401972,5968.609178,9460.245546,Regular,Yes,No,No,Poor,Mix-Use
+62,66.0,62_Awdal.png,Dam, , ,Awdal,Boorama,9.69607278053939,43.3084149344346,16811.92469,26646.90063,Irregular,No,No,No,Poor,Rangeland
+1114,1427.0,1114_Togdheer.png,Dam, , ,,,8.28569622781228,46.4045381424772,8611.452239,13649.1518,Regular,No,No,No,Poor,Rangeland
+64,68.0,64_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69475774986356,43.3188470905027,8138.991952,12900.30224,Irregular,No,No,No,Poor,Rangeland
+345,349.0,345_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49756846919061,43.5175594099093,8711.225491,13807.2924,Irregular,No,No,No,Poor,Agriculture
+140,144.0,140_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.51136785312592,43.4140467389366,5480.340676,8686.339971,Irregular,No,No,No,Poor,Rangeland
+596,603.0,596_Maroodi Jeex.png,Dam,Bali Gubadleh,Bali Gubadleh,Woqooyi Galbeed,Hargeysa,9.05460853154314,44.0095882668905,31675.18766,50205.17245,Irregular,No,No,Yes,Poor,Rangeland
+292,296.0,292_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.44089118238387,43.4845879019661,4880.916887,7736.253266,Irregular,No,No,No,Poor,Rangeland
+182,186.0,182_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.52133308607793,43.4446075945206,20026.6153,31742.18525,Regular,No,No,No,Poor,Agriculture
+1471,1949.0,1471_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.4929601282016,43.4594159764436,4456.650709,7063.791373,Irregular,No,No,No,Nonexistent,Agriculture
+129,133.0,129_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54668737737875,43.4166079836236,6757.157685,10710.09493,Irregular,No,No,No,Poor,Rangeland
+438,456.0,438_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40588932500057,43.8110437486947,8402.65566,13318.20922,Irregular,No,No,No,Poor,Agriculture
+161,165.0,161_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48632318864113,43.4236593502038,5416.492805,8585.141097,Irregular,No,No,No,Poor,Rangeland
+734,748.0,734_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.18860872124863,44.9855511360898,5050.922842,8005.712704,Irregular,No,No,No,Nonexistent,Mix-Use
+47,51.0,47_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.75846905260393,43.4639330671343,9923.584173,15728.88091,Irregular,No,No,No,Poor,Rangeland
+354,358.0,354_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47871085766459,43.5969334486656,2846.656938,4511.951246,Irregular,No,No,No,Poor,Agriculture
+1421,1508.0,1421_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37950215561988,43.5221926275815,10598.14854,16798.06544,Irregular,No,No,No,Nonexistent,Agriculture
+2240,,2240_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37982519950366,43.5232603826027,9127.370993,14466.88302,Irregular,No,No,No,Poor,Agriculture
+1400,1480.0,1400_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.396058128186,43.620465498376,6068.222683,9618.132953,Irregular,No,No,No,Poor,Mix-Use
+1395,1477.0,1395_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.40482607302577,43.6317501246701,9620.607868,15248.66347,Irregular,No,No,No,Poor,Mix-Use
+193,197.0,193_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.50380681383844,43.4388392102353,4750.170588,7529.020382,Irregular,No,No,No,Poor,Agriculture
+295,299.0,295_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46149009549592,43.4589994588476,4035.162367,6395.732352,Irregular,No,No,No,Poor,Agriculture
+92,96.0,92_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65011444761893,43.334181502372,4273.461821,6773.436987,Irregular,No,No,Yes,Poor,Rangeland
+534,556.0,534_Maroodi Jeex.png,Dam, , ,,,9.43659447878869,43.6327310525211,4803.254719,7613.158729,Irregular,No,No,No,Poor,Rangeland
+159,163.0,159_Unknown.png,Dam, , ,,,9.48775342125215,43.4208667380457,10807.56189,17129.98559,Regular,No,No,No,Good,Mix-Use
+1462,1680.0,1462_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.54235125565458,43.595259262972,4385.257579,6950.633263,Irregular,No,No,No,Nonexistent,Agriculture
+268,272.0,268_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4115163852747,43.4734775892109,1932.914935,3063.670171,Irregular,No,No,No,Poor,Rangeland
+440,458.0,440_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40430790220979,43.8086763456099,2685.698469,4256.832073,Irregular,No,No,No,Nonexistent,Agriculture
+1523,2164.0,1523_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54084998157743,43.8125859419718,3059.311592,4849.008874,Irregular,No,No,No,Nonexistent,Agriculture
+230,234.0,230_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59464570136082,43.4313157726066,8944.14121,14176.46382,Irregular,No,No,No,Good,Mix-Use
+570,574.0,570_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.11463151383449,43.8988821437914,8389.534243,13297.41177,Irregular,No,No,No,Poor,Rangeland
+1532,2174.0,1532_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49428981524919,43.7571088539742,3563.452616,5648.072397,Irregular,No,No,No,Poor,Agriculture
+203,207.0,203_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.60005023244604,43.4834729599664,2355.257821,3733.083647,Irregular,No,No,No,Poor,Rangeland
+1476,2053.0,1476_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.43914616031441,43.4990684113289,3076.217209,4875.804277,Irregular,No,No,No,Nonexistent,Agriculture
+135,139.0,135_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57370552990586,43.4152637868943,2507.851667,3974.944893,Irregular,No,No,No,Poor,Rangeland
+147,151.0,147_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48865059970416,43.4437354603311,6518.434441,10331.71859,Irregular,No,No,No,Poor,Mix-Use
+1089,1421.0,1089_Togdheer.png,Dam, , ,,,9.13980680673858,45.952214732117,6091.269359,9654.661934,Irregular,No,No,Unsure,Poor,Rangeland
+188,192.0,188_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47345783324558,43.4510355268281,4799.094658,7606.565033,Irregular,No,No,No,Poor,Agriculture
+601,606.0,601_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.02414603187473,44.0036367724214,1699.807335,2694.194626,Regular,Yes,Yes,Yes,Good,Rangeland
+1677,2203.0,1677_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.20181064187975,44.1672379779611,38992.44269,61803.02166,Irregular,No,No,Yes,Poor,Agriculture
+1472,1978.0,1472_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.49279651228048,43.4656879075917,1673.031819,2651.755433,Irregular,No,No,No,Poor,Agriculture
+138,142.0,138_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.51760319440924,43.4157369345011,11107.87566,17605.98291,Irregular,No,No,No,Poor,Rangeland
+2208,,2208_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.517463979555,43.4147688017948,6097.248074,9664.138198,Irregular,No,No,No,Poor,Agriculture
+2209,,2209_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5164586327727,43.415135043273,10835.58541,17174.40288,Irregular,No,No,No,Poor,Agriculture
+2210,,2210_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5152594224495,43.4156121420618,10541.0192,16707.51543,Irregular,No,No,No,Poor,Agriculture
+594,602.0,594_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.17438209113277,44.0210345377052,8460.444695,13409.80484,Irregular,No,No,No,Nonexistent,Rangeland
+251,256.0,251_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41755362649687,43.4852495407362,3083.076954,4886.676972,Irregular,No,No,No,Poor,Rangeland
+1399,1479.0,1399_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.40159902284939,43.6279382651864,1994.721196,3161.633096,Irregular,No,No,No,Poor,Mix-Use
+1113,1426.0,1113_Togdheer.png,Dam, , ,,,8.28581543236147,46.4033659361563,9674.816803,15334.58463,Regular,No,No,No,Poor,Rangeland
+838,965.0,838_Togdheer.png,Dam, , ,Togdheer,Sheekh,8.38516489414799,45.9292882653213,11672.3335,18500.64859,Regular,No,No,No,Nonexistent,Rangeland
+535,558.0,535_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.44324654693168,43.6640871430087,4541.766423,7198.69978,Irregular,No,No,No,Poor,Agriculture
+614,623.0,614_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.02011061069845,44.2432502161707,10723.72555,16997.10499,Regular,No,Yes,No,Good,Rangeland
+328,332.0,328_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41703196102847,43.5378066605414,6325.644447,10026.14645,Irregular,No,No,No,Poor,Agriculture
+355,359.0,355_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48290611021855,43.595215241277,5322.598053,8436.317914,Irregular,No,No,No,Poor,Agriculture
+121,125.0,121_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59465658816131,43.3452519861233,9418.668965,14928.59031,Irregular,No,No,No,Poor,Urban
+198,202.0,198_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46080399812543,43.4474235720513,2528.705743,4007.998602,Irregular,No,No,No,Poor,Rangeland
+593,601.0,593_Maroodi Jeex.png,Dam,Bali Case,Bali Case,Woqooyi Galbeed,Hargeysa,9.16320560811294,44.0808535368338,13227.76605,20966.00919,Regular,Yes,Yes,Yes,Good,Rangeland
+419,423.0,419_Maroodi Jeex.png,Dam, , ,,,9.35992829195537,43.6058112375154,8315.795141,13180.5353,Irregular,No,No,No,Poor,Agriculture
+197,201.0,197_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.45786562434057,43.4515729903105,4267.20978,6763.527501,Irregular,No,No,No,Poor,Rangeland
+439,457.0,439_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40589848833958,43.8094588711722,5627.854771,8920.149813,Irregular,No,No,No,Poor,Agriculture
+275,290.0,275_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41577325573712,43.6041236035848,20795.30672,32960.56115,Irregular,No,No,No,Poor,Rangeland
+151,155.0,151_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48921882435763,43.4467173454027,3764.772794,5967.164878,Irregular,No,No,No,Poor,Rangeland
+247,251.0,247_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.39994391370663,43.5181661999458,6134.873739,9723.774876,Irregular,No,No,No,Poor,Rangeland
+1700,2207.0,1700_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.11756804261973,44.3063396415267,6863.467824,10878.5965,Irregular,No,No,No,Nonexistent,Rangeland
+2154,3180.0,2154_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.56209397881787,43.6260537354962,4410.916167,6991.302124,Irregular,No,No,No,Nonexistent,Agriculture
+1540,2187.0,1540_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5250832341037,43.6394226281654,4162.326266,6597.287131,Regular,No,No,No,Nonexistent,Agriculture
+2176,,2176_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53130246362684,43.6413683037873,7690.304263,12189.13226,Irregular,No,No,No,Nonexistent,Agriculture
+175,179.0,175_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5784924236233,43.4750821911909,5228.701289,8287.491543,Irregular,No,No,No,Poor,Agriculture
+573,587.0,573_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.16565318314155,44.0190159788333,14347.04813,22740.07129,Irregular,No,Yes,No,Poor,Rangeland
+597,604.0,597_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.01268689991318,44.0033721933036,5384.86708,8535.014322,Irregular,No,No,No,Poor,Rangeland
+116,120.0,116_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.60351562433847,43.3362650247522,9797.81794,15529.54144,Irregular,No,No,No,Poor,Urban
+1473,1988.0,1473_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.49804595024622,43.4643066332434,3322.159123,5265.62221,Irregular,No,No,No,Poor,Agriculture
+319,323.0,319_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.44758589113138,43.5134677392917,5212.905254,8262.454827,Irregular,No,No,No,Poor,Agriculture
+1402,1482.0,1402_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37045712256175,43.5537012172765,4638.401532,7351.866429,Irregular,No,No,No,Nonexistent,Agriculture
+1396,1478.0,1396_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.40607950309063,43.6281333683637,6728.568822,10664.78158,Irregular,No,No,No,Poor,Mix-Use
+741,764.0,741_Maroodi Jeex.png,Dam,Higlada dam,Higlada,Togdheer,Oodweyne,8.82069833397842,44.5474594654964,7778.024405,12328.16868,Irregular,No,No,No,Poor,Rangeland
+763,902.0,763_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35319345452361,44.9589378403034,16048.28762,25436.53588,Irregular,No,No,No,Poor,Mix-Use
+87,92.0,87_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69320921035101,43.3665091506462,5943.219859,9420.003476,Irregular,No,No,No,Poor,Rangeland
+332,337.0,332_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46796669626977,43.5296497303982,3999.779574,6339.650625,Irregular,No,No,No,Poor,Agriculture
+245,249.0,245_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.40668112728947,43.5319133485653,8885.237049,14083.10072,Irregular,No,No,No,Poor,Rangeland
+329,333.0,329_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41622351978358,43.5421722975177,3193.442993,5061.607143,Irregular,No,No,No,Poor,Agriculture
+1470,1939.0,1470_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.5064704307282,43.4667494898417,4164.434628,6600.628885,Irregular,No,No,No,Nonexistent,Agriculture
+2121,3058.0,2121_Maroodi Jeex.png,Dam, , ,Sool,Caynabo,9.69043051028019,43.8993785447014,7711.924802,12223.40081,Irregular,No,No,No,Nonexistent,Mix-Use
+316,320.0,316_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4429911400545,43.5229919383751,2661.597973,4218.632788,Irregular,No,No,No,Poor,Agriculture
+809,955.0,809_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.56231103157657,45.5146529156028,5572.430039,8832.301612,Irregular,No,No,No,Nonexistent,Rangeland
+61,65.0,61_Awdal.png,Dam, , ,Awdal,Boorama,9.69585771374298,43.3033075995749,27227.45876,43155.52213,Irregular,No,No,No,Poor,Rangeland
+2146,3151.0,2146_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.63574020425969,43.6147097512488,8996.524416,14259.4912,Irregular,No,No,No,Good,Agriculture
+112,116.0,112_Unknown.png,Dam,Kooshin,Garbahaadlay,Woqooyi Galbeed,Gabiley,9.60650111248071,43.3014002156078,40218.69492,63746.63144,Irregular,No,No,No,Poor,Agriculture
+2204,,2204_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.61044523118038,43.2991969332443,21646.60522,34309.86927,Irregular,No,Unsure,No,Poor,Agriculture
+243,247.0,243_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.38666510383178,43.5122773115372,11398.84654,18067.17176,Irregular,No,No,No,Poor,Rangeland
+1541,2188.0,1541_Maroodi Jeex.png,Dam, , ,,,9.52172613770695,43.6496794912815,2432.307415,3855.207252,Irregular,No,No,No,Nonexistent,Agriculture
+128,132.0,128_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54951240310467,43.4163220116549,8895.838529,14099.90407,Irregular,No,No,No,Poor,Rangeland
+293,297.0,293_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4388229307807,43.4809131080341,3564.170028,5649.209494,Irregular,No,No,No,Poor,Rangeland
+2145,3150.0,2145_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.85829003783345,43.6745629127335,2381.427007,3774.561806,Irregular,No,No,No,Poor,Agriculture
+331,336.0,331_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46383620539289,43.547845828364,22145.69391,35100.92484,Irregular,No,No,No,Poor,Agriculture
+2140,3142.0,2140_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.7275495381345,43.4854974864758,9426.081024,14940.33842,Irregular,No,No,No,Good,Agriculture
+342,347.0,342_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41165222664405,43.5578684257427,2142.026927,3395.11268,Irregular,No,No,No,Poor,Agriculture
+202,206.0,202_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59879131422495,43.4829766754083,1647.244415,2610.882398,Irregular,No,No,No,Poor,Rangeland
+156,160.0,156_Maroodi Jeex.png,Dam, , ,,,9.48054456218524,43.4377355676329,1846.655438,2926.948869,Irregular,No,No,No,Poor,Rangeland
+1377,1463.0,1377_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,10.6810041705125,47.6906413304652,10743.44947,17028.36741,Regular,Yes,No,No,Poor,Rangeland
+1454,1545.0,1454_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55290456793105,43.5404283568696,3499.749109,5547.102338,Irregular,No,No,No,Poor,Agriculture
+1436,1527.0,1436_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.3347145069979,43.6698170355215,10746.83779,17033.7379,Irregular,No,No,No,Nonexistent,Mix-Use
+191,195.0,191_Unknown.png,Dam, , ,,,9.45746107962134,43.4374254636279,4426.140099,7015.432057,Irregular,No,No,No,Poor,Agriculture
+290,294.0,290_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.44430965546959,43.491851164161,5495.451181,8710.290123,Irregular,No,No,No,Poor,Rangeland
+724,738.0,724_Togdheer.png,Dam, , ,Togdheer,Oodweyne,9.48102119910839,44.8587969939123,9771.167081,15487.29982,Regular,Yes,Yes,No,Poor,Rangeland
+2096,2974.0,2096_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.57370491332753,43.7099168641262,4217.664846,6684.998781,Irregular,No,No,No,Poor,Agriculture
+571,585.0,571_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.10773921199048,43.8997262162019,7595.305336,12038.55896,Irregular,No,No,No,Poor,Rangeland
+1409,1493.0,1409_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37716240602504,43.543773297571,5528.945557,8763.378708,Irregular,No,No,No,Nonexistent,Agriculture
+1401,1481.0,1401_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.3708254384942,43.5521875546122,4022.066953,6374.976121,Irregular,No,No,No,Nonexistent,Agriculture
+115,119.0,115_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.60629090770835,43.3277016045978,11969.40989,18971.51467,Irregular,No,No,No,Poor,Urban
+1493,2128.0,1493_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.63806604216678,43.5897747021571,7994.362047,12671.06384,Irregular,No,No,No,Poor,Agriculture
+137,141.0,137_Maroodi Jeex.png,Dam, , ,,,9.57231910566952,43.4089030506916,5013.26393,7946.023329,Irregular,No,No,No,Poor,Rangeland
+296,300.0,296_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46682871610433,43.4514144559881,5110.641542,8100.366845,Irregular,No,No,No,Poor,Rangeland
+1388,1470.0,1388_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48352971429555,43.7326303410059,11048.28415,17511.53038,Irregular,No,No,No,Nonexistent,Rangeland
+204,208.0,204_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.60173600573398,43.4853097096174,4039.682862,6402.897336,Irregular,No,No,No,Poor,Rangeland
+320,324.0,320_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4459613999398,43.5203188000196,3227.951442,5116.303035,Irregular,No,No,No,Poor,Agriculture
+321,325.0,321_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.44949719853145,43.5311530304521,2791.802744,4425.007349,Irregular,No,No,No,Poor,Agriculture
+179,183.0,179_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5802627527015,43.4745598582449,1757.858787,2786.206178,Irregular,No,No,No,Poor,Agriculture
+1410,1494.0,1410_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37725190126903,43.5421225349563,4670.397595,7402.580188,Irregular,No,No,No,Nonexistent,Agriculture
+69,73.0,69_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.69334932898068,43.3367345744624,15867.27847,25149.63638,Irregular,No,No,No,Poor,Rangeland
+252,257.0,252_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4193476869224,43.5008280121434,9795.523968,15525.90549,Irregular,No,No,No,Poor,Rangeland
+353,357.0,353_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47581313726799,43.596845662073,2817.215021,4465.285809,Irregular,No,No,No,Poor,Agriculture
+249,253.0,249_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.39770756466429,43.5121861455876,3956.128904,6270.464312,Irregular,No,No,No,Poor,Rangeland
+1477,2071.0,1477_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.43874708237718,43.4887568961099,2651.275019,4202.270905,Irregular,No,No,No,Poor,Agriculture
+86,91.0,86_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.70049833880933,43.3715070948092,5580.392892,8844.922733,Irregular,No,Yes,Yes,Poor,Rangeland
+158,162.0,158_Unknown.png,Dam, , ,,,9.49038242741759,43.4218701064422,8839.505211,14010.61576,Irregular,No,No,No,Poor,Mix-Use
+1466,1725.0,1466_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50735130878869,43.4533463071581,4362.160703,6914.024714,Irregular,No,No,No,Nonexistent,Agriculture
+60,64.0,60_Awdal.png,Dam,Magaalo Cad,Magaalo Cad,Awdal,Boorama,9.69572724296861,43.2989712930787,20911.87958,33145.32913,Irregular,No,No,No,Poor,Rangeland
+413,417.0,413_Maroodi Jeex.png,Dam,Magaalo Kuul,Magaalo Kuul,,,9.38645324760563,43.659351053781,4602.073308,7294.286194,Irregular,No,No,No,Poor,Agriculture
+616,624.0,616_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.03431448689385,44.2195267306416,930.2910917,1474.51138,Regular,Yes,Yes,No,Good,Rangeland
+259,263.0,259_Maroodi Jeex.png,Dam, , ,,,9.43484539637121,43.4826945552634,3672.924472,5821.585288,Irregular,No,No,No,Poor,Rangeland
+2116,3057.0,2116_Maroodi Jeex.png,Dam, , ,Sool,Caynabo,9.56419011148795,43.4416185500737,4784.261198,7583.053998,Irregular,No,No,No,Nonexistent,Agriculture
+262,266.0,262_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43671203395239,43.446244948702,11628.83695,18431.70657,Irregular,No,No,No,Poor,Rangeland
+134,138.0,134_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57231868613154,43.4136107555014,2476.906403,3925.896648,Irregular,No,No,No,Poor,Rangeland
+618,625.0,618_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.02935359928796,44.217020208055,738.5886606,1170.663027,Regular,Yes,No,No,Good,Rangeland
+751,782.0,751_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,8.91766498054639,44.3000941908045,9398.282454,14896.27769,Regular,Yes,Yes,Yes,Poor,Rangeland
+50,54.0,50_Awdal.png,Dam, , ,Awdal,Boorama,9.72284330971408,43.2858291527608,7584.804086,12021.91448,Irregular,No,No,No,Poor,Rangeland
+322,326.0,322_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.42342825279184,43.5310398732091,4974.198781,7884.105067,Irregular,No,No,No,Poor,Agriculture
+185,189.0,185_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4925101543042,43.4497048345589,5163.694413,8184.455644,Irregular,No,No,No,Poor,Agriculture
+274,289.0,274_Maroodi Jeex.png,Dam,Diinigoobaale,Diinigoobaale,Woqooyi Galbeed,Gabiley,9.42899632170866,43.5894711102801,3956.58178,6271.182122,Regular,Yes,No,Yes,Poor,Rangeland
+749,780.0,749_Maroodi Jeex.png,Dam,Bali Mataan,Bali Mataan,Togdheer,Burao,9.11018680196133,44.4815103949773,32281.638,51166.39623,Irregular,No,No,No,Poor,Rangeland
+743,766.0,743_Maroodi Jeex.png,Dam,Sabowanaag,Sabowanaag,Togdheer,Oodweyne,9.04159142584642,44.5725481740156,12214.83126,19360.50754,Regular,No,Yes,Yes,Poor,Rangeland
+1414,1500.0,1414_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.3794360382842,43.5348804173641,11679.36026,18511.78601,Irregular,No,No,No,Nonexistent,Agriculture
+46,50.0,46_Maroodi Jeex.png,Dam,Ilma dedo,Ilma dedo,Awdal,Boorama,9.75553902889443,43.4645157456292,10672.25583,16915.52549,Irregular,No,No,No,Poor,Rangeland
+324,328.0,324_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43014896488473,43.5681127438082,3751.423996,5946.007033,Irregular,No,No,No,Poor,Agriculture
+264,268.0,264_Unknown.png,Dam, , ,,,9.42044260352886,43.4595470540065,18721.08014,29672.91202,Irregular,No,No,No,Poor,Mix-Use
+266,270.0,266_Maroodi Jeex.png,Dam, , ,,,9.42018340828028,43.4709976842209,3595.874054,5699.460375,Irregular,No,No,No,Poor,Rangeland
+521,525.0,521_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.27029521127668,43.7841302471309,1776.049963,2815.039192,Irregular,No,No,No,Poor,Rangeland
+1530,2172.0,1530_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.50228968189411,43.7626592282355,4192.720261,6645.461614,Irregular,No,No,No,Poor,Agriculture
+365,369.0,365_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41177492492423,43.5969472360724,10725.21204,16999.46109,Irregular,No,No,No,Poor,Agriculture
+1117,1428.0,1117_Togdheer.png,Dam, , ,,,8.32048040583124,46.4780785788911,22613.73906,35842.77641,Regular,No,No,No,Poor,Rangeland
+263,267.0,263_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43619863130352,43.448333646612,6704.037646,10625.89967,Irregular,No,No,No,Good,Rangeland
+1408,1492.0,1408_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37676259219128,43.5462025711383,7835.181123,12418.76208,Irregular,No,No,No,Poor,Agriculture
+313,317.0,313_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46803650398545,43.4918393354765,9437.125757,14957.84432,Irregular,No,No,No,Poor,Agriculture
+2133,3141.0,2133_Maroodi Jeex.png,Dam, , ,Togdheer,Sheekh,9.70726609127012,43.4870297511989,9033.339151,14317.84255,Irregular,No,No,No,Nonexistent,Agriculture
+369,373.0,369_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49521031231155,43.6130853289934,3277.45017,5194.75852,Irregular,No,No,No,Poor,Agriculture
+326,330.0,326_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43028909758505,43.5572274238792,1984.255816,3145.045469,Irregular,No,No,No,Poor,Agriculture
+237,241.0,237_Maroodi Jeex.png,Dam, , ,,,9.6563424179276,43.3741171423033,7038.4573,11155.95482,Irregular,No,No,No,Poor,Rangeland
+414,418.0,414_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.38555182030891,43.6583078390031,3949.889436,6260.574756,Irregular,No,No,No,Nonexistent,Agriculture
+418,422.0,418_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35964979192454,43.6078979805126,2886.368786,4574.894525,Irregular,No,No,No,Poor,Agriculture
+725,741.0,725_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.49361484055395,44.8322575088381,4233.274111,6709.739466,Regular,Yes,Yes,No,Poor,Rangeland
+209,218.0,209_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62634425526207,43.4986089660532,9067.474746,14371.94747,Irregular,No,No,No,Poor,Mix-Use
+1488,2116.0,1488_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59589577977869,43.6725104937375,8112.298076,12857.99245,Irregular,No,No,No,Poor,Agriculture
+341,346.0,341_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41105741288257,43.5596627841734,1738.067699,2754.837303,Irregular,No,No,No,Poor,Agriculture
+566,572.0,566_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.14617718161798,43.8619732007321,14726.11753,23340.89628,Irregular,No,No,No,Poor,Rangeland
+726,742.0,726_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.49282156267576,44.9018338527975,9854.043997,15618.65973,Regular,No,Yes,Yes,Poor,Rangeland
+537,569.0,537_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.44238527269981,43.6705702262237,8416.046597,13339.43386,Irregular,No,No,No,Poor,Agriculture
+2151,3173.0,2151_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.5984219833489,43.5817902630876,5229.249279,8288.360107,Regular,No,No,No,Good,Agriculture
+103,107.0,103_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65708182683437,43.4582493684769,9462.284594,14997.72108,Irregular,No,No,No,Poor,Mix-Use
+51,55.0,51_Awdal.png,Dam, , ,Awdal,Boorama,9.72457289499285,43.2823590862823,2478.601914,3928.584033,Irregular,No,No,No,Poor,Rangeland
+58,62.0,58_Awdal.png,Dam, , ,Awdal,Boorama,9.69788528135696,43.2867201366088,10152.75844,16092.12213,Irregular,No,No,No,Poor,Rangeland
+143,147.0,143_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47454955215009,43.4313510001877,6302.947768,9990.172212,Irregular,No,No,No,Poor,Rangeland
+613,620.0,613_Maroodi Jeex.png,Dam,Bahadhamal,Bahadhamal,Woqooyi Galbeed,Hargeysa,8.9848922765496,44.2815291196893,9070.574781,14376.86103,Regular,No,No,No,Poor,Rangeland
+248,252.0,248_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.39790393370919,43.5111291179498,2385.382524,3780.8313,Irregular,No,No,No,Poor,Rangeland
+104,108.0,104_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65725776806548,43.4610125507657,3010.299722,4771.325059,Irregular,No,No,No,Poor,Mix-Use
+2123,3060.0,2123_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,9.69032066375583,44.3330684766095,3205.675834,5080.996197,Irregular,No,No,No,Poor,Agriculture
+144,148.0,144_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47487336743779,43.4349912302915,1728.296545,2739.350024,Irregular,No,No,No,Poor,Rangeland
+752,783.0,752_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,8.8709581257211,44.3958618881114,7403.27154,11734.18539,Regular,Yes,Yes,Yes,Poor,Rangeland
+294,298.0,294_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.42798091649835,43.4765381283546,3712.5419,5884.378911,Irregular,No,No,No,Poor,Rangeland
+1502,2147.0,1502_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69678537833464,43.5251091789407,9321.161969,14774.04172,Irregular,No,No,No,Nonexistent,Agriculture
+113,117.0,113_Unknown.png,Dam, , ,,,9.60538659015475,43.3035092100598,10046.61825,15923.88992,Irregular,No,No,No,Poor,Mix-Use
+261,265.0,261_Unknown.png,Dam, , ,,,9.43959057740713,43.4430713336218,18176.45036,28809.67381,Irregular,No,No,No,Poor,Rangeland
+2205,,2205_Unknown.png,Dam, , ,,,9.60610749939892,43.3076386173042,8904.76306,14114.04945,Irregular,No,No,No,Poor,Agriculture
+172,176.0,172_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57349996446243,43.4700903040219,4687.680871,7429.97418,Irregular,No,No,No,Poor,Agriculture
+184,188.0,184_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49709638599633,43.4502447644456,19656.11116,31154.9362,Irregular,No,No,No,Poor,Agriculture
+59,63.0,59_Awdal.png,Dam, , ,Awdal,Boorama,9.69565677828672,43.2971413523674,20428.03997,32378.44334,Regular,Yes,Yes,Yes,Good,Mix-Use
+154,158.0,154_Maroodi Jeex.png,Dam, , ,,,9.45977161459933,43.4414509532293,5163.834745,8184.678071,Irregular,No,No,No,Poor,Rangeland
+105,109.0,105_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65663802059925,43.463425349704,9389.057214,14881.65568,Irregular,No,No,No,Poor,Rangeland
+310,314.0,310_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53232706761145,43.4959811787091,3179.201029,5039.033631,Irregular,No,No,No,Poor,Agriculture
+337,341.0,337_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.44066905686326,43.5568478039799,3145.576414,4985.738617,Irregular,No,No,No,Poor,Agriculture
+536,566.0,536_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.44150477324204,43.6691167447593,6959.473909,11030.76615,Irregular,No,No,No,Poor,Agriculture
+260,264.0,260_Unknown.png,Dam, , ,,,9.44358447402459,43.4407274128991,20602.59968,32655.1205,Irregular,No,No,No,Poor,Rangeland
+265,269.0,265_Unknown.png,Dam, , ,,,9.41712894374176,43.4625263224456,16130.80934,25567.33281,Irregular,No,No,No,Poor,Rangeland
+356,360.0,356_Maroodi Jeex.png,Dam,Laaya,Laaya,Woqooyi Galbeed,Gabiley,9.48077448887864,43.5770804757357,13470.12903,21350.15452,Irregular,No,No,No,Poor,Agriculture
+1391,1473.0,1391_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49942555882584,43.6957967432332,5411.746711,8577.618536,Irregular,No,No,No,Poor,Mix-Use
+2160,3488.0,2160_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.5568025209176,43.4872408936124,2916.484133,4622.627351,Regular,No,No,No,Nonexistent,Urban
+1362,1460.0,1362_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.96376469101502,46.6936102972766,3862.32051,6121.778008,Regular,No,No,No,Poor,Rangeland
+609,614.0,609_Maroodi Jeex.png,Dam,Salaxley,Salaxley - GIZ,Woqooyi Galbeed,Hargeysa,9.02925688179416,44.2125219496956,862.5998287,1367.220729,Regular,Yes,Yes,Yes,Good,Rangeland
+1387,1469.0,1387_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48468656331849,43.7209025247665,5519.770702,8748.836562,Irregular,No,No,No,Poor,Mix-Use
+269,273.0,269_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.3802238544685,43.5164288499681,11651.94509,18468.33297,Irregular,No,No,No,Poor,Rangeland
+2238,,2238_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.38022950411941,43.5150594437433,6225.387876,9867.239784,Regular,No,No,Unsure,Nonexistent,Agriculture
+880,981.0,880_Sool.png,Dam, , ,Togdheer,Burao,8.51250996170392,47.456872891482,14682.06765,23271.07723,Irregular,No,No,No,Poor,Rangeland
+918,996.0,918_Maroodi Jeex.png,Dam, , ,Togdheer,Sheekh,9.61419687346244,44.4694052396678,2960.605818,4692.560221,Irregular,No,No,No,Nonexistent,Rangeland
+363,367.0,363_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.42557545960226,43.6168582392986,8767.092881,13895.84222,Irregular,No,No,No,Poor,Agriculture
+2128,3062.0,2128_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,9.6793869967759,43.4760017975947,2821.58596,4472.213747,Irregular,No,No,No,Poor,Urban
+118,122.0,118_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59572624416134,43.3391643925196,5805.941817,9202.41778,Irregular,No,No,No,Poor,Urban
+1503,2148.0,1503_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69752979923243,43.5370426353492,5089.300325,8066.541016,Irregular,No,No,No,Nonexistent,Agriculture
+91,95.0,91_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.6605449904164,43.3717824896563,3776.735436,5986.125666,Irregular,No,No,No,Nonexistent,Rangeland
+111,115.0,111_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.63881918576202,43.430211955667,11090.51899,17578.47259,Irregular,No,No,No,Poor,Mix-Use
+1481,2091.0,1481_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.45779806936026,43.5029090721967,2801.065353,4439.688584,Irregular,No,No,No,Poor,Agriculture
+54,58.0,54_Awdal.png,Dam, , ,Awdal,Boorama,9.69474067691642,43.291263299832,26966.92483,42742.57585,Irregular,No,No,No,Poor,Rangeland
+56,60.0,56_Awdal.png,Dam, , ,Awdal,Boorama,9.69186585302853,43.2838817682221,6489.910835,10286.50867,Irregular,No,No,No,Poor,Mix-Use
+602,609.0,602_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.02330371263126,44.0088592068635,1169.5757,1853.777485,Regular,Yes,Yes,Yes,Good,Rangeland
+920,1191.0,920_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.61458966669262,44.453244300071,826.0903432,1309.353194,Regular,Yes,No,No,Poor,Rangeland
+376,380.0,376_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.46760974000614,43.6424506253231,4858.376986,7700.527523,Irregular,No,No,No,Poor,Agriculture
+638,647.0,638_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50172597107021,43.8236719599501,7408.080723,11741.80795,Irregular,No,No,No,Poor,Agriculture
+1521,2163.0,1521_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53820480355222,43.8127290022849,12923.34015,20483.49414,Irregular,No,No,No,Poor,Agriculture
+398,410.0,398_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57679178095522,43.7073630358432,12981.99508,20576.4622,Irregular,Yes,Yes,No,Poor,Agriculture
+1422,1509.0,1422_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37862518473824,43.5209603306916,9879.701828,15659.3274,Irregular,No,No,No,Nonexistent,Agriculture
+723,737.0,723_Togdheer.png,Dam, , ,Togdheer,Oodweyne,9.55530788418061,44.9624504594122,15488.08223,24548.61034,Regular,Yes,Yes,No,Poor,Rangeland
+1474,2009.0,1474_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50138449719723,43.566454229454,5173.496003,8199.991165,Irregular,No,No,No,Nonexistent,Agriculture
+67,71.0,67_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69367930988824,43.3319141843833,9975.744439,15811.55494,Irregular,No,No,No,Poor,Rangeland
+196,200.0,196_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.44835438397536,43.4499331731338,1620.535653,2568.549011,Irregular,No,No,No,Poor,Rangeland
+221,228.0,221_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65858682044386,43.5267339899098,12271.34573,19450.08298,Irregular,No,No,No,Poor,Mix-Use
+236,240.0,236_Maroodi Jeex.png,Dam, , ,,,9.61503647149088,43.3640658152192,12090.63239,19163.65234,Irregular,Unsure,Unsure,Unsure,Unsure,Urban
+267,271.0,267_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.42258457120338,43.4831023416275,6836.967769,10836.59391,Irregular,No,No,No,Poor,Rangeland
+368,372.0,368_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.51006638281175,43.5945461955844,12635.35117,20027.03161,Irregular,No,No,No,Poor,Agriculture
+733,747.0,733_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.18708981456249,44.9895310684239,15725.52023,24924.94956,Regular,No,No,Yes,Poor,Mix-Use
+2149,3170.0,2149_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.60900998335408,43.5862314915405,12413.7186,19675.74398,Irregular,No,No,No,Good,Agriculture
+132,136.0,132_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54961873023716,43.4024947853403,1792.332786,2840.847466,Regular,No,No,No,Nonexistent,Rangeland
+176,180.0,176_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.58001861341039,43.4732750190657,3897.364764,6177.32315,Irregular,No,No,No,Poor,Agriculture
+186,190.0,186_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49005569060798,43.4518663682205,5715.000743,9058.276177,Regular,No,No,No,Poor,Agriculture
+1393,1475.0,1393_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49656759510149,43.6832591704271,5793.047887,9181.980902,Regular,No,No,No,Nonexistent,Rangeland
+142,146.0,142_Maroodi Jeex.png,Dam,Geedbalaadh 1 - Cagasayd,Geedbalaadh 1 - Cagasayd,Woqooyi Galbeed,Gabiley,9.4787232380047,43.4311712976627,6997.944941,11091.74273,Irregular,No,No,No,Poor,Rangeland
+157,161.0,157_Maroodi Jeex.png,Dam, , ,,,9.47799431616682,43.4401415392974,3427.235037,5432.167534,Irregular,No,No,No,Poor,Mix-Use
+612,618.0,612_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.99295169079267,44.270135729503,6852.707723,10861.54174,Regular,No,No,No,Nonexistent,Rangeland
+1251,1451.0,1251_Sool.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.17254557109426,48.908211558414,2862.930939,4537.745538,Regular,No,No,No,Poor,Rangeland
+270,274.0,270_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37975319492742,43.5193728331709,34659.03765,54934.57468,Irregular,No,No,No,Poor,Rangeland
+2239,,2239_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.3796705469581,43.5181210082726,5434.219224,8613.23747,Irregular,No,No,No,Poor,Agriculture
+119,123.0,119_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.60003636876765,43.3443282296677,4658.248063,7383.32318,Irregular,No,No,No,Poor,Urban
+187,191.0,187_Maroodi Jeex.png,Dam, , ,,,9.4700009932204,43.4460804708923,5716.142988,9060.086636,Irregular,No,No,No,Poor,Agriculture
+238,242.0,238_Unknown.png,Dam,Qase,Allaybaday  (Qase Dam),,,9.39731592318963,43.4901036138272,42665.19531,67624.33457,Irregular,No,No,No,Good,Rangeland
+1417,1503.0,1417_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.38008022711653,43.5310291631032,9233.286152,14634.75855,Irregular,No,No,No,Nonexistent,Agriculture
+52,56.0,52_Awdal.png,Dam, , ,Awdal,Boorama,9.72004421812471,43.2914531593523,5854.435198,9279.279789,Irregular,No,No,No,Poor,Rangeland
+55,59.0,55_Awdal.png,Dam, , ,Awdal,Boorama,9.69175729214084,43.2856426901094,16142.16823,25585.33664,Irregular,No,No,No,Poor,Mix-Use
+211,220.0,211_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.6156748204576,43.5183756685755,15019.59093,23806.05162,Irregular,No,No,No,Poor,Rangeland
+2098,3056.0,2098_Maroodi Jeex.png,Dam, , ,Sool,Caynabo,9.5660785096828,43.7124362248959,8492.338997,13460.35731,Irregular,No,No,No,Nonexistent,Agriculture
+222,229.0,222_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65220633327068,43.5268302896085,10534.19128,16696.69318,Irregular,No,No,No,Poor,Rangeland
+936,1333.0,936_Maroodi Jeex.png,Dam, , ,Sanaag,Ceel-Afwein,9.7374822226407,44.4797850591178,4459.648896,7068.543501,Irregular,No,No,No,Nonexistent,Mix-Use
+336,340.0,336_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4468701112986,43.5597255395371,4122.083689,6533.502646,Irregular,No,No,No,Poor,Agriculture
+431,435.0,431_Maroodi Jeex.png,Dam, , ,,,9.38924284118325,43.7556854704564,3896.080489,6175.287575,Irregular,No,No,No,Poor,Agriculture
+1407,1491.0,1407_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37584866012965,43.5485257219405,4407.393692,6985.719002,Irregular,No,No,No,Nonexistent,Agriculture
+361,365.0,361_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.42180732990262,43.603542922332,2838.59747,4499.176991,Irregular,No,No,No,Poor,Agriculture
+323,327.0,323_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4217691667282,43.5414394852329,7196.109712,11405.83389,Irregular,No,No,No,Poor,Agriculture
+73,78.0,73_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.70998806647376,43.3299628898324,7945.608119,12593.78887,Irregular,No,No,No,Poor,Mix-Use
+1419,1506.0,1419_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.38025576083175,43.5282456541017,10869.80322,17228.63811,Irregular,No,No,No,Nonexistent,Agriculture
+2244,,2244_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37974633689819,43.5270558993427,4874.099232,7725.447283,Irregular,No,No,No,Nonexistent,Agriculture
+1390,1472.0,1390_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.50367600235692,43.7243743982967,3816.839736,6049.690982,Irregular,No,No,No,Poor,Mix-Use
+592,597.0,592_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.22914131251671,44.1752393568372,2603.847239,4127.097874,Regular,Yes,Yes,Yes,Good,Rangeland
+339,343.0,339_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41710270895768,43.5647485493007,3822.02792,6057.914252,Irregular,No,No,No,Poor,Agriculture
+1456,1547.0,1456_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.49865080976857,43.5864689708094,3115.851819,4938.625133,Irregular,No,No,No,Poor,Agriculture
+1939,2215.0,1939_Togdheer.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.0763455994543,44.7841161917376,10210.1692,16183.11818,Regular,Yes,Yes,Yes,Good,Rangeland
+1383,1467.0,1383_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43706246843947,43.710381975367,6607.655695,10473.13428,Irregular,No,No,No,Nonexistent,Rangeland
+246,250.0,246_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.40788312548416,43.5135535394307,8762.953695,13889.28161,Irregular,No,No,No,Poor,Rangeland
+309,313.0,309_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.52612083833134,43.4910472264182,843.472187,1336.903416,Irregular,No,No,No,Poor,Agriculture
+1457,1548.0,1457_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.49903312351404,43.5890635308417,3069.621742,4865.350462,Irregular,No,No,No,Nonexistent,Agriculture
+1501,2146.0,1501_Maroodi Jeex.png,Dam,Botor,Botor,Woqooyi Galbeed,Gabiley,9.69619453588882,43.5124680773474,18224.22342,28885.39412,Regular,No,Yes,Yes,Poor,Agriculture
+2187,,2187_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69871412182884,43.5159039846106,6265.355361,9930.588247,Irregular,No,No,Yes,Good,Agriculture
+762,882.0,762_Togdheer.png,Dam, , ,Sanaag,Ceel-Afwein,9.35099660970542,44.9505101438361,15009.33937,23789.80291,Regular,No,No,Yes,Poor,Rangeland
+2153,3179.0,2153_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.60569589027081,43.5665168058198,6872.420605,10892.78666,Irregular,No,No,No,Good,Agriculture
+415,419.0,415_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.36271743801442,43.6076208165406,5265.449608,8345.737629,Irregular,No,No,No,Poor,Agriculture
+921,1192.0,921_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.61490745995282,44.4511502966749,9188.770778,14564.20168,Irregular,No,No,No,Nonexistent,Rangeland
+189,193.0,189_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48559632252583,43.4494287641814,3237.123207,5130.840283,Irregular,No,No,No,Poor,Agriculture
+43,43.0,43_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.77401185251035,43.3979527340637,3809.377308,6037.863034,Irregular,No,No,No,Poor,Mix-Use
+378,382.0,378_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.48679906958504,43.6561663934225,7547.274439,11962.42999,Irregular,No,No,No,Poor,Agriculture
+396,408.0,396_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.56708535024977,43.6958631360495,5876.914954,9314.910202,Irregular,No,No,No,Nonexistent,Agriculture
+199,203.0,199_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.45712735547353,43.4480864632792,1994.492366,3161.2704,Irregular,No,No,No,Poor,Rangeland
+1478,2073.0,1478_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.4301325437613,43.4918504270366,2441.81389,3870.275016,Irregular,No,No,No,Poor,Agriculture
+685,693.0,685_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67569153027773,43.7018966159035,1269.143884,2011.593056,Irregular,No,No,No,Poor,Agriculture
+2236,,2236_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67710948918218,43.7028414474842,1493.466119,2367.143798,Irregular,No,No,No,Poor,Agriculture
+2237,,2237_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67719324043183,43.7014891752496,694.9563418,1101.505802,Irregular,No,No,No,Poor,Agriculture
+150,154.0,150_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48296138461009,43.4408780166707,3183.329034,5045.576518,Irregular,No,No,No,Poor,Rangeland
+436,440.0,436_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40359742729029,43.4825848737145,4258.842076,6750.264691,Irregular,No,No,No,Poor,Agriculture
+987,1416.0,987_Togdheer.png,Dam, , ,,,9.79282097221992,45.4667074049029,4689.284814,7432.51643,Irregular,No,No,No,Nonexistent,Rangeland
+587,592.0,587_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.27084088839939,44.1095783682848,30305.9547,48034.93821,Regular,No,No,No,Good,Rangeland
+180,184.0,180_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59527725536597,43.479153148528,9048.458952,14341.80744,Irregular,No,No,No,Poor,Agriculture
+1382,1466.0,1382_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47840594350022,43.7085759676204,2856.232234,4527.12809,Irregular,No,No,No,Poor,Mix-Use
+969,1405.0,969_Togdheer.png,Dam, , ,,,9.68769041300331,45.3681638471047,10968.08538,17384.41532,Irregular,No,No,No,Nonexistent,Rangeland
+141,145.0,141_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47806199089612,43.4265444902046,7662.802927,12145.54264,Irregular,No,No,No,Poor,Rangeland
+2124,3061.0,2124_Unknown.png,Dam, , ,Togdheer,Burao,9.51314236515961,43.3971397238725,8869.258745,14057.77511,Irregular,No,No,No,Poor,Agriculture
+122,126.0,122_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62202849561985,43.3469451874233,8262.126245,13095.4701,Irregular,No,No,No,Poor,Mix-Use
+57,61.0,57_Awdal.png,Dam, , ,Awdal,Boorama,9.69070162846325,43.290938565488,10543.97875,16712.20631,Irregular,No,No,No,Poor,Mix-Use
+65,69.0,65_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69436637103833,43.3226141080055,12493.16392,19801.66481,Irregular,No,No,No,Poor,Rangeland
+330,334.0,330_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.44560574060112,43.5697542530191,4782.368067,7580.053386,Irregular,No,No,No,Poor,Agriculture
+89,94.0,89_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.66948037190021,43.3512394199295,7519.269259,11918.04177,Irregular,No,No,No,Poor,Rangeland
+1384,1468.0,1384_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.45737208444071,43.7271801856721,7211.028686,11429.48047,Irregular,No,No,No,Poor,Mix-Use
+1534,2176.0,1534_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.50077094420951,43.7375876695472,2913.650909,4618.136691,Irregular,No,No,No,Nonexistent,Agriculture
+1392,1474.0,1392_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5000459706927,43.6923683817594,5180.224307,8210.655527,Irregular,No,No,No,Nonexistent,Mix-Use
+178,182.0,178_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59105329488916,43.480908293548,7752.860862,12288.28447,Irregular,No,No,No,Poor,Urban
+420,424.0,420_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.3585276663582,43.6076481203656,4204.918451,6664.795745,Irregular,No,No,No,Poor,Agriculture
+1463,1681.0,1463_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.53844777164346,43.5131164795134,6621.981978,10495.84143,Irregular,No,No,No,Nonexistent,Agriculture
+299,309.0,299_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49836278476888,43.4756782485801,9103.211042,14428.5895,Irregular,No,No,No,Poor,Rangeland
+314,318.0,314_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.45753840733166,43.4909278319713,3092.760528,4902.025438,Irregular,No,No,No,Nonexistent,Agriculture
+992,1417.0,992_Togdheer.png,Dam, , ,,,9.81136297104214,45.4426326513106,9626.889448,15258.61978,Regular,Yes,Yes,Unsure,Poor,Rangeland
+1261,1453.0,1261_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.74626446057047,48.8241428339703,8390.280261,13298.59421,Irregular,No,No,No,Nonexistent,Urban
+108,112.0,108_Maroodi Jeex.png,Dam, , ,,,9.65430230891465,43.464483991226,1999.142759,3168.641274,Regular,No,No,No,Poor,Rangeland
+1495,2131.0,1495_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62645105800202,43.5841607607708,12628.38017,20015.98256,Regular,No,No,No,Poor,Agriculture
+256,260.0,256_Maroodi Jeex.png,Dam, , ,,,9.42678344565469,43.497384695475,3686.989378,5843.878165,Irregular,No,No,No,Poor,Rangeland
+713,723.0,713_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.68879468601376,44.3332255946612,9159.797447,14518.27895,Regular,Unsure,No,Unsure,Poor,Rangeland
+931,1219.0,931_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.59802376687165,44.3922481047752,3649.77829,5784.89859,Irregular,No,No,No,Nonexistent,Rangeland
+107,111.0,107_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65519876562272,43.4637995637942,1211.503914,1920.233704,Irregular,No,No,No,Poor,Rangeland
+1527,2168.0,1527_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54881166905359,43.7682332626156,4987.873819,7905.780003,Irregular,No,No,No,Poor,Agriculture
+720,734.0,720_Togdheer.png,Dam, , ,Togdheer,Oodweyne,9.79195505984187,44.9042072217356,8073.90532,12797.13993,Irregular,No,No,No,Nonexistent,Mix-Use
+1418,1505.0,1418_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.3803046720923,43.5298648625772,6766.845028,10725.44937,Irregular,No,No,No,Nonexistent,Agriculture
+637,646.0,637_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50103852420608,43.8220831592773,7655.678044,12134.2497,Irregular,No,No,No,Good,Agriculture
+2129,3063.0,2129_Maroodi Jeex.png,Dam, , ,Sool,Caynabo,9.68083149778862,43.4806851309691,2818.673213,4467.597043,Regular,No,No,No,Poor,Urban
+1434,1525.0,1434_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.33850465995228,43.6626941877198,9114.397226,14446.3196,Irregular,No,No,No,Poor,Mix-Use
+100,104.0,100_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.6248665480683,43.4417439716778,5647.623197,8951.482768,Irregular,No,No,No,Poor,Agriculture
+125,129.0,125_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55351204209138,43.4013580483374,3864.831534,6125.757982,Irregular,No,No,No,Poor,Rangeland
+2207,,2207_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55429802513714,43.4041841758927,3085.369802,4890.311137,Irregular,No,No,No,Nonexistent,Agriculture
+2211,,2211_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62632984558601,43.4366064049642,953.7511418,1511.69556,Irregular,No,No,No,Poor,Agriculture
+744,767.0,744_Maroodi Jeex.png,Dam,Sabowanaag 2,Sabowanaag 2,Togdheer,Oodweyne,9.04326321172561,44.5811380660047,4988.733311,7907.142299,Irregular,No,No,No,Poor,Rangeland
+1412,1498.0,1412_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37782279838051,43.5374635781054,11481.82987,18198.70034,Irregular,No,No,No,Nonexistent,Agriculture
+163,167.0,163_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47397201888162,43.4300606320818,1050.534326,1665.096907,Irregular,No,No,No,Poor,Rangeland
+589,594.0,589_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.24868977598725,44.1539211109085,25199.5446,39941.2782,Regular,Yes,Yes,Yes,Good,Rangeland
+974,1410.0,974_Togdheer.png,Dam, , ,,,9.73392890613864,45.3843203960725,7144.577864,11324.15591,Irregular,No,No,No,Poor,Rangeland
+2213,,2213_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47365052418502,43.4294829625583,3538.922072,5609.191484,Irregular,No,No,Yes,Poor,Agriculture
+1442,1533.0,1442_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.36674162080242,43.5938012040247,4024.524781,6378.871777,Irregular,No,No,No,Poor,Agriculture
+1420,1507.0,1420_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37984289843127,43.5245837319885,5020.413841,7957.355938,Irregular,No,No,No,Nonexistent,Agriculture
+2241,,2241_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37869328235757,43.5240627898959,12215.65591,19361.81463,Irregular,No,No,No,Nonexistent,Agriculture
+2242,,2242_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.38004087147671,43.5254770043015,3251.549729,5153.70632,Irregular,No,No,No,Nonexistent,Agriculture
+2243,,2243_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37983519104043,43.5263538106821,3085.244444,4890.112444,Irregular,No,No,No,Nonexistent,Agriculture
+334,339.0,334_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41119370357115,43.5189948464847,3108.311789,4926.674185,Irregular,No,No,No,Poor,Agriculture
+75,81.0,75_Awdal.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.70981200224311,43.3161200523611,12925.67147,20487.18928,Irregular,No,No,Yes,Poor,Rangeland
+155,159.0,155_Maroodi Jeex.png,Dam, , ,,,9.47947444546427,43.4418890243598,2354.878899,3732.483056,Irregular,No,No,No,Poor,Rangeland
+1432,1523.0,1432_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.3392555958518,43.6675346367752,26628.67999,42206.45778,Regular,No,No,No,Poor,Mix-Use
+250,254.0,250_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.39730765861889,43.5180339163064,7010.755549,11112.04755,Irregular,No,No,No,Poor,Mix-Use
+417,421.0,417_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35760297634435,43.6071069320698,11696.32896,18538.6814,Irregular,No,No,No,Poor,Agriculture
+639,648.0,639_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.49860725788249,43.8199600375403,7214.165146,11434.45176,Irregular,No,No,No,Poor,Agriculture
+785,948.0,785_Togdheer.png,Dam,Yiroowe,Yiroowe - dam 1,Woqooyi Galbeed,Hargeysa,9.4114428920539,45.6831515079629,12369.80565,19606.14196,Irregular,No,No,No,Poor,Rangeland
+120,124.0,120_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59184519164716,43.355227330712,4797.18118,7603.53217,Irregular,No,No,No,Poor,Rangeland
+1380,1464.0,1380_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47231374755959,43.7022211430332,2472.24802,3918.513111,Irregular,No,No,No,Nonexistent,Rangeland
+574,588.0,574_Maroodi Jeex.png,Dam,Gumburaha,Gumburaha,Woqooyi Galbeed,Hargeysa,9.17964784969562,44.0209558616557,13578.68176,21522.21058,Regular,No,Yes,No,Poor,Rangeland
+2038,2275.0,2038_Togdheer.png,Dam, , ,Sanaag,Ceerigaabo,8.84408821710546,44.7865593150082,5623.640633,8913.470404,Irregular,No,Yes,Yes,Good,Rangeland
+1479,2089.0,1479_Maroodi Jeex.png,Dam, , ,,,9.43119185993469,43.4931480126032,2944.91929,4667.697075,Irregular,No,No,No,Poor,Agriculture
+152,156.0,152_Awdal.png,Dam, , ,Woqooyi Galbeed,Gabiley,10.0323882087808,43.3285071520597,1432.798058,2270.984922,Irregular,No,No,No,Unsure,Rangeland
+1411,1495.0,1411_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37786598152349,43.5391317291307,8017.362731,12707.51993,Irregular,No,No,No,Nonexistent,Agriculture
+1519,2161.0,1519_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53351988580825,43.7923704787297,4303.446827,6820.96322,Irregular,No,No,No,Nonexistent,Agriculture
+298,308.0,298_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49079559945563,43.4753693070724,4817.979819,7636.498013,Irregular,No,No,No,Poor,Rangeland
+375,379.0,375_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47639640033229,43.651770541987,10124.77479,16047.76804,Irregular,No,No,No,Poor,Agriculture
+919,1089.0,919_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,9.60394791463568,44.4578054669791,17610.09954,27912.00776,Irregular,No,No,No,Poor,Rangeland
+136,140.0,136_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57387929620195,43.4099506428614,4029.949695,6387.470266,Irregular,No,No,No,Poor,Rangeland
+645,653.0,645_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50244307449503,43.8324705075208,3818.299104,6052.00408,Irregular,No,No,No,Poor,Agriculture
+1389,1471.0,1389_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49810318140493,43.724763397805,2116.365109,3354.438698,Irregular,No,No,No,Poor,Mix-Use
+372,376.0,372_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49055357025812,43.6359895220915,4938.829706,7828.045084,Irregular,No,No,No,Poor,Agriculture
+68,72.0,68_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69052228765427,43.3351915273076,7235.498991,11468.2659,Irregular,No,No,Yes,Poor,Mix-Use
+308,312.0,308_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.52259427673923,43.495248011321,4840.809169,7672.682533,Irregular,No,No,No,Poor,Agriculture
+739,762.0,739_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,8.7885429285294,44.6451302661537,7236.05818,11469.15222,Irregular,No,No,No,Poor,Rangeland
+2215,,2215_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.51667983065776,43.4934596555722,3322.472484,5266.118887,Irregular,No,No,No,Poor,Agriculture
+753,784.0,753_Togdheer.png,Dam, , ,Togdheer,Burao,8.7325891521025,44.8294195152532,4375.514777,6935.190922,Irregular,No,No,No,Poor,Rangeland
+96,100.0,96_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.64046448915047,43.3914659299329,5822.79248,9229.126081,Irregular,No,No,No,Nonexistent,Rangeland
+367,371.0,367_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.38067748544782,43.6003261533002,7499.124241,11886.11192,Irregular,No,No,No,Poor,Agriculture
+839,966.0,839_Togdheer.png,Dam, , ,Togdheer,Oodweyne,8.37431464629717,45.912042258272,9974.488333,15809.56401,Irregular,No,No,No,Nonexistent,Rangeland
+110,114.0,110_Maroodi Jeex.png,Dam, , ,,,9.64727086509162,43.4586747162982,5304.808465,8408.121418,Irregular,No,No,No,Poor,Rangeland
+784,947.0,784_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.45046599045097,45.6569953703019,3734.250563,5918.787142,Irregular,No,No,No,Poor,Rangeland
+978,1412.0,978_Togdheer.png,Dam, , ,,,9.31546180443716,44.7593396887315,11926.14253,18902.9359,Irregular,No,No,No,Nonexistent,Mix-Use
+218,222.0,218_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65610568154622,43.5001235070061,7567.192104,11993.99948,Irregular,No,No,No,Poor,Rangeland
+427,431.0,427_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.43297603875143,43.7890293217012,3104.341194,4920.380793,Irregular,No,No,No,Poor,Agriculture
+63,67.0,63_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69584239699542,43.3128064263161,19349.36064,30668.73662,Irregular,No,No,No,Poor,Rangeland
+718,730.0,718_Togdheer.png,Dam,Go'da Weyn,Go'da Weyn,Togdheer,Oodweyne,9.77563080267811,44.8995778263792,10415.14641,16508.00705,Regular,Yes,Yes,No,Poor,Rangeland
+1130,1430.0,1130_Sool.png,Dam, , ,,,8.53903098841282,48.0315407390648,11272.44139,17866.8196,Regular,Yes,Yes,Unsure,Poor,Rangeland
+257,261.0,257_Maroodi Jeex.png,Dam, , ,,,9.42718767479362,43.4945287352599,2314.94807,3669.192692,Irregular,No,No,No,Poor,Rangeland
+721,735.0,721_Togdheer.png,Dam, , ,Togdheer,Oodweyne,9.77809645684023,44.90974821369,13085.86053,20741.08895,Irregular,No,Yes,No,Poor,Rangeland
+736,750.0,736_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.07300076396056,44.8959342295053,10365.18688,16428.82121,Irregular,Yes,Unsure,Yes,Poor,Rangeland
+430,434.0,430_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.39846460937547,43.7471156361641,6934.643735,10991.41032,Irregular,No,No,No,Nonexistent,Agriculture
+730,744.0,730_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.24226553784044,44.8991801843696,17602.31448,27899.66845,Regular,Yes,Yes,Yes,Poor,Rangeland
+2150,3171.0,2150_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.60030304565544,43.5902748185801,13344.73176,21151.39984,Irregular,No,No,No,Good,Agriculture
+1441,1532.0,1441_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.43336807070914,43.6259317577106,5053.297138,8009.475964,Irregular,No,No,Unsure,Poor,Agriculture
+240,244.0,240_Unknown.png,Dam, , ,,,9.39584853929909,43.4961372305593,14164.38808,22450.55511,Irregular,No,No,No,Poor,Rangeland
+428,432.0,428_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.41660728789971,43.7719756347205,8000.15522,12680.24602,Irregular,No,No,No,Poor,Agriculture
+429,433.0,429_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40597316351092,43.7503694450048,13984.16177,22164.8964,Irregular,No,No,No,Nonexistent,Agriculture
+153,157.0,153_Awdal.png,Dam,Geel Casays,Baki,Woqooyi Galbeed,Gabiley,10.0379935268651,43.3245618266549,11449.20023,18146.98237,Irregular,No,No,No,Poor,Rangeland
+805,953.0,805_Togdheer.png,Dam,Duruqsi,Duruqsi,Woqooyi Galbeed,Hargeysa,8.52707893531785,45.4887409109034,7396.164863,11722.92131,Regular,Yes,Yes,Unsure,Poor,Rangeland
+644,652.0,644_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50326914196921,43.8326202880666,3754.047079,5950.164621,Irregular,No,No,No,Good,Agriculture
+1728,2211.0,1728_Togdheer.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.0164483356586,44.7253988086146,3567.212063,5654.031119,Regular,Yes,Yes,Yes,Good,Rangeland
+171,175.0,171_Maroodi Jeex.png,Dam,Indhanka dam, ,Woqooyi Galbeed,Gabiley,9.56984343131253,43.4699136271846,9316.428101,14766.53854,Irregular,No,No,No,Poor,Agriculture
+1222,1444.0,1222_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,11.0078941808038,48.3226937501011,796.4080658,1262.306784,Irregular,Yes,No,No,Poor,Rangeland
+1492,2124.0,1492_Maroodi Jeex.png,Dam, , ,,,9.64786040670567,43.5852090408211,13848.20452,21949.40416,Irregular,No,No,No,Nonexistent,Agriculture
+346,350.0,346_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53015668618424,43.5441059802359,15433.49958,24462.09684,Irregular,No,No,No,Poor,Agriculture
+1416,1502.0,1416_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.38012978947243,43.5321172707276,8117.927508,12866.9151,Irregular,No,No,No,Nonexistent,Agriculture
+301,311.0,301_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.51487914622416,43.4778406912815,12831.80254,20338.40703,Irregular,No,No,No,Poor,Agriculture
+1438,1529.0,1438_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.34470913783995,43.6759241701136,9669.754979,15326.56164,Irregular,No,No,No,Nonexistent,Rangeland
+603,611.0,603_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.03419367491579,44.0482896114535,3742.096494,5931.222943,Irregular,No,No,No,Nonexistent,Rangeland
+131,135.0,131_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53630884555231,43.4153372034028,2638.290548,4181.690519,Irregular,No,No,No,Poor,Rangeland
+253,258.0,253_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.41775768961834,43.4995887047015,3986.67559,6318.880811,Irregular,No,No,No,Poor,Rangeland
+457,518.0,457_Maroodi Jeex.png,Dam,Sheekh Mooldhe,Sheekh Mooldhe,Woqooyi Galbeed,Hargeysa,9.36131373285185,43.8303387060077,9404.338875,14905.87712,Irregular,No,No,No,Nonexistent,Agriculture
+74,80.0,74_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.70919432622784,43.3354899947131,11266.5398,17857.46559,Irregular,No,No,Yes,Poor,Rangeland
+239,243.0,239_Unknown.png,Dam,Qase,Allaybaday  (Qase Dam),,,9.39652737830341,43.4923731944375,13647.54857,21631.36448,Irregular,No,No,No,Nonexistent,Rangeland
+2152,3174.0,2152_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.60087439332794,43.5783824653949,2691.170556,4265.505332,Irregular,No,No,No,Poor,Agriculture
+1494,2129.0,1494_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.63083895926401,43.5852409528688,9453.894871,14984.42337,Irregular,No,No,No,Poor,Agriculture
+351,355.0,351_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46412354033478,43.5859323799457,5685.687608,9011.814858,Irregular,No,No,No,Poor,Agriculture
+1487,2098.0,1487_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59545100561062,43.6279070805271,7999.887435,12679.82159,Irregular,No,No,No,Nonexistent,Agriculture
+190,194.0,190_Maroodi Jeex.png,Dam, , ,,,9.48122536606655,43.4485665292131,3078.398319,4879.261335,Irregular,No,No,No,Poor,Agriculture
+748,779.0,748_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.10664908581268,44.4838751347961,12304.0088,19501.85395,Irregular,No,No,No,Nonexistent,Rangeland
+177,181.0,177_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.58228725405746,43.4852630243247,13806.06087,21882.60647,Irregular,No,No,No,Poor,Agriculture
+1435,1526.0,1435_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.33355601787592,43.6685083102781,10186.89913,16146.23513,Irregular,No,No,No,Nonexistent,Mix-Use
+652,662.0,652_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.53879895477302,43.8480788102269,7343.99286,11640.22868,Irregular,No,No,No,Poor,Agriculture
+735,749.0,735_Togdheer.png,Dam,Caraale,Caraale,Woqooyi Galbeed,Hargeysa,9.15061686149837,44.9361290055105,10404.47311,16491.08987,Irregular,No,No,No,Poor,Rangeland
+1506,2150.0,1506_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.70650106822783,43.5958739170496,5407.100484,8570.254266,Irregular,No,No,No,Nonexistent,Agriculture
+684,692.0,684_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67523977025028,43.7013214631492,3496.914703,5542.609805,Irregular,No,No,No,Poor,Agriculture
+432,436.0,432_Awdal.png,Dam, , ,,,10.2568325240277,43.247327960885,11094.10767,17584.16065,Regular,Yes,Yes,Yes,Good,Rangeland
+1394,1476.0,1394_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4571783361199,43.6919588324899,4013.141482,6360.829249,Irregular,No,No,Unsure,Poor,Mix-Use
+42,42.0,42_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.75862051688095,43.4011185231356,10266.91448,16273.05946,Irregular,No,No,No,Poor,Mix-Use
+242,246.0,242_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.39335639667359,43.5019904272697,2466.390112,3909.228328,Irregular,No,No,No,Nonexistent,Rangeland
+83,87.0,83_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69297108196014,43.387140261086,7433.351872,11781.86272,Irregular,No,No,Yes,Poor,Mix-Use
+1531,2173.0,1531_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49836117572226,43.7618003233864,9253.560373,14666.89319,Irregular,No,No,No,Poor,Agriculture
+740,763.0,740_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,8.80299703372989,44.6313009803323,25112.2258,39802.8779,Regular,No,No,Yes,Poor,Rangeland
+973,1409.0,973_Togdheer.png,Dam, , ,,,9.72159220802125,45.4022834570445,4583.110093,7264.229497,Irregular,No,No,No,Nonexistent,Rangeland
+102,106.0,102_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.6234342228539,43.3820599204131,2361.661216,3743.233028,Irregular,No,No,No,Poor,Rangeland
+520,524.0,520_Maroodi Jeex.png,Dam,Bender-amaan,Bender amaan,Woqooyi Galbeed,Hargeysa,9.28589348938087,43.7300409751571,10669.79314,16911.62213,Irregular,No,No,No,Poor,Rangeland
+960,1399.0,960_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.91495482044332,44.7110472151116,24447.55731,38749.37834,Irregular,No,No,No,Nonexistent,Rangeland
+877,973.0,877_Sool.png,Dam, , ,Togdheer,Burao,8.2523259644926,47.2307596157015,58047.01352,92004.51644,Irregular,No,No,No,Nonexistent,Rangeland
+170,174.0,170_Maroodi Jeex.png,Dam, ,Idhanka Deerayahanka,Woqooyi Galbeed,Gabiley,9.56642445443534,43.4697478808214,17865.1583,28316.2759,Irregular,No,No,No,Poor,Agriculture
+956,1393.0,956_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.79019149153178,44.7491082369679,8116.103383,12864.02386,Irregular,No,No,No,Nonexistent,Rangeland
+1413,1499.0,1413_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37880399493665,43.5361715634706,6627.282289,10504.24243,Irregular,No,No,No,Nonexistent,Agriculture
+78,83.0,78_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.70650031105166,43.3582326798587,4967.393471,7873.318651,Irregular,No,No,Yes,Poor,Mix-Use
+532,536.0,532_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.33156771102534,43.6790452197071,13957.14967,22122.08222,Regular,No,No,No,Poor,Rangeland
+1520,2162.0,1520_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53927721152784,43.8076292904343,8449.456797,13392.38902,Irregular,No,No,No,Poor,Agriculture
+2248,,2248_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.33142752096716,43.6779761323655,9918.679393,15721.10684,Irregular,No,No,No,Poor,Agriculture
+2249,,2249_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.32641065442704,43.6774000717943,4754.346422,7535.639079,Irregular,No,No,No,Nonexistent,Agriculture
+624,633.0,624_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.00516031599061,44.2833154909534,17480.58282,27706.72376,Irregular,No,No,No,Nonexistent,Rangeland
+408,412.0,408_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.56087205726061,43.6910167163168,2458.994,3897.50549,Irregular,No,No,No,Poor,Agriculture
+1524,2165.0,1524_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54404778271386,43.8159943052549,6507.763463,10314.80509,Irregular,No,No,No,Poor,Agriculture
+804,952.0,804_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.52291066724684,45.4804894238738,16007.87058,25372.47488,Regular,No,No,Yes,Poor,Rangeland
+358,362.0,358_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48715233618751,43.5590911127915,4842.967613,7676.103666,Irregular,No,No,No,Poor,Agriculture
+712,722.0,712_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.68113864768664,44.2924296275832,8954.919569,14193.54752,Irregular,No,No,No,Nonexistent,Rangeland
+300,310.0,300_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49953597615576,43.4811714416266,2403.819942,3810.054609,Irregular,No,No,No,Poor,Agriculture
+527,533.0,527_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.19013729239246,43.8306666597478,12284.13431,19470.35288,Irregular,No,No,No,Poor,Rangeland
+388,397.0,388_Maroodi Jeex.png,Dam,Ijaara dam,Ijaara,Woqooyi Galbeed,Gabiley,9.56226750081667,43.6375870951585,14059.30846,22284.00391,Irregular,No,No,No,Poor,Agriculture
+1499,2133.0,1499_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.66618874005345,43.5866429032367,8740.334204,13853.42971,Irregular,No,No,No,Nonexistent,Agriculture
+241,245.0,241_Unknown.png,Dam,Looyar,Allaybeday (Looyar dam),Woqooyi Galbeed,Gabiley,9.39123211623948,43.5041360316805,62297.63352,98741.74913,Irregular,No,No,No,Poor,Mix-Use
+357,361.0,357_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47284574691994,43.5728111422409,6106.727693,9679.163394,Irregular,No,No,No,Poor,Agriculture
+935,1330.0,935_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.73029482326533,44.477569293724,3807.45377,6034.814226,Regular,Yes,No,No,Poor,Mix-Use
+692,700.0,692_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.68580956868906,43.8472403644479,8274.416602,13114.95031,Irregular,Yes,No,Yes,Poor,Agriculture
+719,733.0,719_Togdheer.png,Dam, , ,Togdheer,Oodweyne,9.78837373928545,44.9074042358126,1371.388092,2173.650126,Irregular,No,No,No,Nonexistent,Mix-Use
+311,315.0,311_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53711650014306,43.4710157873331,4374.873753,6934.174899,Irregular,No,No,No,Poor,Agriculture
+1439,1530.0,1439_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40419197237621,43.7321468773578,13727.69459,21758.39593,Irregular,No,No,No,Nonexistent,Agriculture
+2155,3183.0,2155_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.51017568002117,43.6191672321681,6686.342721,10597.85321,Irregular,No,No,No,Poor,Agriculture
+350,354.0,350_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46127479496071,43.580789075792,4168.802154,6607.551414,Irregular,No,No,No,Poor,Agriculture
+340,345.0,340_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.40366785039267,43.5516221283106,1595.691926,2529.171702,Irregular,No,No,No,Poor,Agriculture
+101,105.0,101_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.60813441946903,43.4497830707758,4844.843727,7679.077307,Irregular,No,No,No,Poor,Mix-Use
+1903,2214.0,1903_Togdheer.png,Dam, , ,Woqooyi Galbeed,Gabiley,8.9183491463534,44.7896193827723,1990.033038,3154.202365,Irregular,No,No,No,Nonexistent,Rangeland
+831,964.0,831_Togdheer.png,Dam,Dhagaxdheer,Dhagaxdheer,Togdheer,Sheekh,8.42034224695673,45.7623839022901,7226.273196,11453.64301,Irregular,No,No,No,Nonexistent,Rangeland
+28,28.0,28_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.74672633870765,43.3438204440952,35076.05727,55595.55078,Irregular,No,Yes,Yes,Good,Mix-Use
+84,88.0,84_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69972228230924,43.3833299394866,4883.814423,7740.84586,Irregular,No,No,Yes,Poor,Mix-Use
+1525,2166.0,1525_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57473209479024,43.7668759427182,7897.60431,12517.70283,Irregular,No,No,Yes,Poor,Agriculture
+1727,2210.0,1727_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.04718670814171,44.5803258702434,6230.534311,9875.396883,Regular,No,Yes,No,Poor,Rangeland
+1241,1447.0,1241_Sool.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.40584322242052,49.0500360524463,330124.4383,523247.2348,Irregular,No,No,No,Nonexistent,Rangeland
+965,1401.0,965_Togdheer.png,Dam, , ,,,9.90643181648461,44.9840855666199,1275.170134,2021.144663,Irregular,No,No,No,Nonexistent,Urban
+168,172.0,168_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54575597111733,43.4623651720687,16391.25781,25980.14362,Irregular,No,No,No,Poor,Agriculture
+710,720.0,710_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.67841516232954,44.3021134626161,18152.47248,28771.66888,Irregular,No,No,No,Nonexistent,Rangeland
+1533,2175.0,1533_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4849628114733,43.7563533819359,3505.513602,5556.239059,Irregular,No,No,No,Poor,Agriculture
+377,381.0,377_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48272564661961,43.6544791938454,8808.494848,13961.46433,Irregular,No,No,No,Poor,Agriculture
+731,745.0,731_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.29136599575479,44.9191897991989,3518.743062,5577.207753,Regular,Unsure,No,Yes,Poor,Rangeland
+1547,2195.0,1547_Awdal.png,Dam, , ,Awdal,Boorama,9.70403785045622,43.2846295086897,6169.351545,9778.422199,Irregular,No,No,No,Nonexistent,Rangeland
+2156,3200.0,2156_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.51216741177263,43.6224053311661,3402.733427,5393.332482,Irregular,No,No,No,Poor,Urban
+707,716.0,707_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.66786139328312,44.2865339250236,7236.687793,11470.15015,Irregular,No,No,No,Poor,Rangeland
+849,969.0,849_Togdheer.png,Dam, , ,Togdheer,Burao,8.57179460279125,46.3592006499967,15384.71549,24384.77404,Regular,Yes,Yes,Yes,Poor,Rangeland
+2053,2719.0,2053_Togdheer.png,Dam, , ,Togdheer,Burao,9.53067318749881,44.9086611793994,4761.202738,7546.50634,Irregular,No,No,No,Poor,Rangeland
+343,348.0,343_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43615707562179,43.5742691933393,4337.603677,6875.101828,Irregular,No,No,No,Poor,Agriculture
+702,711.0,702_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67287956777597,43.991852195454,10145.47634,16080.58,Irregular,No,No,No,Good,Agriculture
+968,1404.0,968_Togdheer.png,Dam,Qoyta,Qoyta 2,,,9.67985738049339,45.4446423567841,14615.35809,23165.34258,Irregular,No,No,No,Poor,Rangeland
+360,364.0,360_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.42772872303963,43.5848098929697,4672.952301,7406.629396,Irregular,No,No,No,Poor,Agriculture
+764,915.0,764_Togdheer.png,Dam,Xaaxi,Xaaxi,Woqooyi Galbeed,Hargeysa,9.35091203846478,44.9624542486665,13527.24147,21440.67773,Irregular,No,No,No,Nonexistent,Mix-Use
+1455,1546.0,1455_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5504010331633,43.5590203532739,5528.296615,8762.350135,Irregular,No,No,No,Poor,Agriculture
+3142,,3142_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.3507204685025,44.9663463373117,4140.275858,6562.337234,Irregular,No,No,No,Nonexistent,Rangeland
+219,226.0,219_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.66282912962427,43.5078692449751,7516.541122,11913.71768,Irregular,No,No,No,Poor,Rangeland
+709,719.0,709_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.68019760025209,44.2981762037588,7816.065385,12388.46364,Irregular,No,No,No,Poor,Rangeland
+1450,1541.0,1450_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.58035769257979,43.5666563340139,12704.07192,20135.95399,Irregular,No,No,No,Poor,Agriculture
+333,338.0,333_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43500278581714,43.5332691629241,4820.114603,7639.881645,Irregular,No,No,No,Poor,Agriculture
+1425,1515.0,1425_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.3676101769734,43.5707917322457,39477.48191,62571.80882,Irregular,No,No,No,Poor,Agriculture
+1415,1501.0,1415_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37979598420145,43.5331664907899,9542.051773,15124.15206,Irregular,No,No,No,Nonexistent,Agriculture
+2148,3169.0,2148_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.64297340582532,43.6096227450898,7165.905091,11357.95957,Irregular,No,No,No,Good,Agriculture
+1437,1528.0,1437_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.34072491075902,43.6793783368306,6698.521055,10617.15587,Irregular,No,No,Unsure,Nonexistent,Rangeland
+569,573.0,569_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.16611742957441,43.8579418396041,12687.40031,20109.52949,Irregular,No,No,No,Poor,Rangeland
+327,331.0,327_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.42460704067248,43.5457257290898,4536.797145,7190.823474,Irregular,No,No,No,Poor,Agriculture
+1949,2216.0,1949_Togdheer.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.07821519675565,44.7847406715878,5551.639978,8799.349365,Irregular,No,No,No,Nonexistent,Rangeland
+1403,1486.0,1403_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.369917238984,43.5549856104275,2749.144825,4357.394547,Irregular,No,No,No,Nonexistent,Agriculture
+760,788.0,760_Maroodi Jeex.png,Dam,Axmed buur,Axmed Buur,Togdheer,Burao,9.60798685157777,44.5215389416747,5012.172565,7944.293516,Regular,Yes,No,Yes,Poor,Rangeland
+846,967.0,846_Togdheer.png,Dam, , ,Togdheer,Burao,8.29233887952182,46.3175562460305,22759.86594,36074.38752,Regular,No,No,Yes,Nonexistent,Rangeland
+967,1403.0,967_Togdheer.png,Dam,Qoyta 2 dam,Qoyta 1,,,9.66867077995289,45.4472957970704,8797.571081,13944.15016,Irregular,No,No,No,Nonexistent,Rangeland
+996,1420.0,996_Togdheer.png,Dam, , ,,,9.7991893742169,45.5847006429829,12400.62165,19654.98531,Regular,No,No,Yes,Good,Rangeland
+1486,2097.0,1486_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5816729064124,43.6517219324264,4531.406975,7182.280056,Irregular,No,No,No,Nonexistent,Agriculture
+1461,1677.0,1461_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.5270901418488,43.5970443568901,2520.59155,3995.137607,Irregular,No,No,No,Nonexistent,Agriculture
+200,204.0,200_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47506765484637,43.4576660495099,5688.651439,9016.51253,Irregular,No,No,No,Poor,Rangeland
+1443,1534.0,1443_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.38059310394681,43.5792571643403,6270.596471,9938.895407,Irregular,No,No,No,Poor,Agriculture
+646,654.0,646_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50116258595898,43.8336484902517,1690.158714,2678.901562,Irregular,No,No,No,Poor,Agriculture
+210,219.0,210_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.61420132397063,43.5231435159523,25548.26301,40493.99688,Irregular,No,No,No,Poor,Rangeland
+359,363.0,359_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.42830503073259,43.5860795613738,2303.29689,3650.725571,Irregular,No,No,No,Poor,Agriculture
+1363,1461.0,1363_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.93790902363795,47.2246409813966,32155.92221,50967.13671,Irregular,No,No,No,Poor,Urban
+986,1415.0,986_Togdheer.png,Dam, , ,,,9.79307973634414,45.4657295775235,13687.48757,21694.66779,Irregular,No,No,No,Nonexistent,Rangeland
+312,316.0,312_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53936009761736,43.456088582112,3579.298761,5673.188536,Irregular,No,No,No,Poor,Agriculture
+106,110.0,106_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65705610673562,43.467971854266,8168.971265,12947.81945,Regular,No,No,No,Poor,Rangeland
+864,971.0,864_Togdheer.png,Dam, , ,Togdheer,Burao,8.8032197029127,45.8917186546782,8826.879417,13990.60388,Regular,No,Yes,No,Poor,Rangeland
+525,531.0,525_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.35440092878776,43.7519746406985,2796.585881,4432.588621,Irregular,No,No,No,Poor,Rangeland
+1406,1489.0,1406_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.37257795429405,43.5506957254822,4481.922524,7103.8472,Irregular,No,No,No,Nonexistent,Agriculture
+1511,2155.0,1511_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.58547065585086,43.9154840491305,2925.020148,4636.156935,Irregular,No,No,No,Poor,Agriculture
+437,455.0,437_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40634006201968,43.4802736390426,2656.303327,4210.240773,Irregular,No,No,No,Poor,Agriculture
+227,231.0,227_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.66788294696876,43.5051156054762,3758.954724,5957.943238,Irregular,No,No,No,Poor,Rangeland
+1131,1431.0,1131_Sool.png,Dam, , ,,,8.53814058664221,48.0333103428307,4340.022677,6878.935942,Regular,No,No,Yes,Poor,Rangeland
+1787,2212.0,1787_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,8.93506117297615,44.6292862585701,8480.930754,13442.27524,Regular,No,No,No,Nonexistent,Rangeland
+1250,1450.0,1250_Sool.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.17354351368855,48.9039995607701,3395.250154,5381.471495,Irregular,No,No,No,Poor,Rangeland
+940,1363.0,940_Maroodi Jeex.png,Dam, , ,Sanaag,Ceel-Afwein,9.71881011615047,44.4028533642543,16678.33368,26435.15889,Irregular,No,No,No,Nonexistent,Rangeland
+1448,1539.0,1448_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.58296660794645,43.5529079200283,15491.05116,24553.31609,Irregular,No,No,No,Poor,Agriculture
+1482,2096.0,1482_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.45835358806149,43.5036156215485,2986.411143,4733.461662,Irregular,No,No,No,Nonexistent,Agriculture
+2235,,2235_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46501618237195,43.5049136997771,6082.323406,9640.482599,Regular,No,No,No,Poor,Agriculture
+3253,,3253_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.5903084800255,43.5530914136241,13370.88561,21192.8537,Irregular,No,No,No,Nonexistent,Agriculture
+941,1376.0,941_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.70140571761626,44.3688311008684,3946.111986,6254.587497,Irregular,No,No,No,Nonexistent,Rangeland
+362,366.0,362_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.42414252200613,43.6126144163697,4611.209018,7308.766293,Irregular,No,No,No,Poor,Agriculture
+352,356.0,352_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46982824902179,43.588100242479,5150.101336,8162.910618,Irregular,No,No,No,Poor,Agriculture
+2245,,2245_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47223935802604,43.5921128483543,3927.487988,6225.068461,Irregular,No,No,No,Nonexistent,Agriculture
+399,411.0,399_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.55854372477768,43.6920305482133,16071.34426,25473.08066,Regular,Yes,No,No,Poor,Agriculture
+875,972.0,875_Togdheer.png,Dam,Bali Case dam, ,Togdheer,Burao,8.64653690161926,46.5546655540498,7771.641775,12318.05221,Regular,No,No,No,Poor,Rangeland
+133,137.0,133_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.56269784784558,43.4110376849901,2053.114961,3254.187213,Irregular,No,No,No,Poor,Rangeland
+318,322.0,318_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43387754925143,43.516888156848,3076.570353,4876.364009,Irregular,No,No,No,Poor,Agriculture
+422,426.0,422_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35876162196299,43.6027830937566,6812.09379,10797.16866,Irregular,No,No,No,Poor,Agriculture
+349,353.0,349_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.45962767651523,43.5750688565495,2893.903412,4586.836908,Irregular,No,No,No,Poor,Agriculture
+533,537.0,533_Maroodi Jeex.png,Dam,Private dam 533,Faroweyne,Woqooyi Galbeed,Hargeysa,9.33741400255924,43.6752459600578,16301.28776,25837.54111,Irregular,No,No,No,Poor,Rangeland
+737,760.0,737_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.07549758968339,44.886649389443,4568.037516,7240.339463,Regular,No,No,No,Poor,Rangeland
+1433,1524.0,1433_Maroodi Jeex.png,Dam,Faroweyne,Faroweyne,Woqooyi Galbeed,Hargeysa,9.33219563862854,43.6727997155053,8727.026598,13832.33716,Irregular,No,No,No,Nonexistent,Urban
+2250,,2250_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.32769451827252,43.6743771552751,8536.92949,13531.03324,Irregular,No,No,No,Nonexistent,Agriculture
+297,301.0,297_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48139833815446,43.4791620514377,2525.830771,4003.441772,Irregular,No,No,No,Poor,Rangeland
+348,352.0,348_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.46099464635279,43.5731229719075,5370.948653,8512.953615,Irregular,No,No,No,Poor,Agriculture
+761,881.0,761_Maroodi Jeex.png,Dam,Biyo-Fadhiisiga dam,Biyo Fadhiisinka,Sanaag,Ceel-Afwein,9.74726679872752,44.793999936513,8575.2541,13591.77775,Regular,Yes,Yes,No,Poor,Rangeland
+806,954.0,806_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.51611778339176,45.5222061048875,10492.35881,16630.38871,Irregular,No,Unsure,No,Poor,Rangeland
+2071,2914.0,2071_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,9.75161974283042,44.7936654429015,805.6628837,1276.975671,Regular,Yes,No,No,Good,Rangeland
+374,378.0,374_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47258837647957,43.6454937940625,6140.636176,9732.908338,Irregular,No,No,No,Poor,Agriculture
+162,166.0,162_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48329401584661,43.4253321227912,8812.678201,13968.09495,Irregular,No,No,No,Poor,Rangeland
+904,994.0,904_Maroodi Jeex.png,Dam, , ,Togdheer,Sheekh,9.48154394545937,44.6008571751313,13071.30993,20718.02625,Regular,No,Yes,Yes,Poor,Rangeland
+1337,1459.0,1337_Sool.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.33994691815279,46.7787339689364,897.1151506,1421.927514,Regular,No,No,No,Poor,Rangeland
+228,232.0,228_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59728361332963,43.4258141032152,8239.244284,13059.20219,Irregular,No,No,No,Poor,Mix-Use
+703,712.0,703_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67120034253135,43.9966801213726,7086.011836,11231.32876,Irregular,No,No,No,Poor,Agriculture
+3174,,3174_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67711150997337,43.9966804808929,6623.593972,10498.39645,Irregular,No,No,No,Nonexistent,Agriculture
+705,714.0,705_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67800939833011,44.0531133663696,8859.856452,14042.87248,Irregular,No,No,No,Good,Rangeland
+94,98.0,94_Maroodi Jeex.png,Dam,Xuunshaley,Xuunshaley,Woqooyi Galbeed,Gabiley,9.7199758282266,43.4220296432706,4013.065901,6360.709453,Irregular,No,No,No,Poor,Urban
+201,205.0,201_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48456534128188,43.4610259689698,3315.531662,5255.117685,Irregular,No,No,No,Poor,Rangeland
+722,736.0,722_Togdheer.png,Dam, , ,Togdheer,Oodweyne,9.77825479303722,44.9109836290203,19023.75824,30152.65681,Irregular,No,No,No,Nonexistent,Rangeland
+373,377.0,373_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48985770061799,43.6393967187585,4149.598602,6577.113785,Irregular,No,No,No,Poor,Agriculture
+789,951.0,789_Togdheer.png,Dam,Cali Saahid,Cali Saahid,Woqooyi Galbeed,Hargeysa,9.08831687458225,45.4117818197759,3978.137959,6305.348665,Irregular,No,No,No,Poor,Rangeland
+174,178.0,174_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57176358366486,43.4773736975156,4048.386308,6416.692298,Irregular,No,No,No,Poor,Agriculture
+738,761.0,738_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.04111628927641,44.9138981836749,2087.532785,3308.739465,Irregular,No,No,No,Nonexistent,Rangeland
+226,230.0,226_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.63692189310542,43.4954024117562,3792.118459,6010.507758,Irregular,No,No,No,Poor,Rangeland
+85,89.0,85_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.70238317881284,43.3783776739449,3533.115167,5599.98754,Irregular,No,No,Yes,Poor,Mix-Use
+623,632.0,623_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.01905504789571,44.1615951988074,1692.234522,2682.191717,Regular,Yes,No,No,Good,Rangeland
+81,85.0,81_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.68763350283465,43.4000235193328,7186.036987,11389.86862,Irregular,No,No,No,Poor,Mix-Use
+410,414.0,410_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.53578606213179,43.6946767364017,5865.580394,9296.944924,Irregular,No,No,No,Poor,Agriculture
+435,439.0,435_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40128454865858,43.484849457893,9207.582634,14594.01847,Irregular,No,No,No,Poor,Agriculture
+130,134.0,130_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.72131661211585,43.4048076980022,11477.2615,18191.45948,Irregular,No,No,No,Poor,Rangeland
+635,644.0,635_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50987561338414,43.8013633314452,11945.0733,18932.94118,Regular,No,Yes,Yes,Good,Agriculture
+1192,1438.0,1192_Sanaag.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.97990744880034,48.1108305227776,1078.877436,1710.020736,Irregular,No,No,No,Nonexistent,Rangeland
+88,93.0,88_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.68033350752917,43.3573012041525,8006.461036,12690.24074,Irregular,No,No,No,Poor,Rangeland
+181,185.0,181_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57993592332624,43.5028313811683,6132.872428,9720.602798,Irregular,No,No,No,Poor,Agriculture
+651,661.0,651_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.53715599828443,43.8533738136885,6867.189084,10884.4947,Irregular,No,No,No,Poor,Agriculture
+938,1362.0,938_Maroodi Jeex.png,Dam, , ,Sanaag,Ceel-Afwein,9.73288062208341,44.4123438801214,6527.338657,10345.83177,Irregular,No,No,No,Nonexistent,Rangeland
+456,460.0,456_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.38774028071771,43.8643062944939,7108.887246,11267.58629,Irregular,No,Yes,Yes,Poor,Agriculture
+981,1414.0,981_Togdheer.png,Dam, , ,,,9.65862854292793,45.6189609116545,8143.744532,12907.83508,Regular,Yes,Unsure,Yes,Poor,Rangeland
+663,671.0,663_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.3958929413009,44.1043467462559,18616.84225,29507.69496,Regular,No,Yes,Yes,Good,Rangeland
+881,986.0,881_Sanaag.png,Dam, , ,Togdheer,Burao,9.74650846991796,47.1810957918514,1771.540014,2807.890922,Regular,No,No,No,Nonexistent,Rangeland
+1538,2183.0,1538_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.54636231094276,43.7533549658562,3076.815806,4876.753052,Irregular,No,No,No,Poor,Agriculture
+1725,2208.0,1725_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.12014688272926,44.4869110619577,6242.697863,9894.676113,Regular,Yes,Yes,Yes,Good,Rangeland
+44,44.0,44_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.76580014172464,43.3969902645477,1212.186127,1921.315011,Irregular,No,No,No,Good,Rangeland
+972,1408.0,972_Togdheer.png,Dam, , ,,,9.71460138094363,45.4136693568112,4216.682087,6683.441108,Irregular,No,No,Unsure,Nonexistent,Rangeland
+25,25.0,25_Awdal.png,Dam, , ,Awdal,Boorama,9.74557010674578,43.3147791299171,2490.457534,3947.375191,Irregular,No,No,No,Poor,Rangeland
+902,992.0,902_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,9.37478478910672,44.6088202996746,2770.566905,4391.348545,Regular,No,No,No,Nonexistent,Rangeland
+76,82.0,76_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.71005775818304,43.3507517629522,3232.947206,5124.221321,Irregular,No,No,Yes,Poor,Rangeland
+1505,2149.0,1505_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.71518780414813,43.5376280009198,8565.723651,13576.67199,Irregular,No,No,No,Poor,Agriculture
+364,368.0,364_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4192312377233,43.6117892172408,9077.364417,14387.6226,Irregular,No,No,No,Poor,Agriculture
+1447,1538.0,1447_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.60299351118357,43.5303716530629,16240.96788,25741.9341,Irregular,No,No,No,Nonexistent,Mix-Use
+689,697.0,689_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.6911177524708,43.7832374741311,6023.858709,9547.816054,Irregular,No,No,No,Nonexistent,Agriculture
+942,1377.0,942_Maroodi Jeex.png,Dam, , ,Sanaag,Ceerigaabo,9.72949612119312,44.5581338404389,3067.412863,4861.849388,Irregular,No,No,No,Nonexistent,Rangeland
+126,130.0,126_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55775147461772,43.4040926312574,5137.324547,8142.659406,Irregular,No,No,No,Poor,Rangeland
+235,239.0,235_Maroodi Jeex.png,Dam, , ,,,9.56465081655197,43.3879672844708,4779.794202,7575.97381,Irregular,No,No,No,Poor,Mix-Use
+590,596.0,590_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.24783306503631,44.1696492482432,20792.22343,32955.67413,Regular,Yes,Yes,Yes,Good,Rangeland
+767,920.0,767_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.20579511195426,45.1252265449647,5032.137883,7975.938545,Irregular,No,No,No,Poor,Rangeland
+164,168.0,164_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4778473076226,43.4320548651343,3554.103191,5633.253557,Irregular,No,No,No,Nonexistent,Rangeland
+2212,,2212_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47721475887949,43.4316434790373,2948.93429,4674.06085,Irregular,No,No,No,Poor,Agriculture
+167,171.0,167_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54914111002089,43.4626458429532,9428.150554,14943.61863,Irregular,No,No,No,Poor,Rangeland
+664,672.0,664_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.39547371483467,44.0965730446092,2044.316081,3240.240989,Regular,No,Yes,Yes,Good,Rangeland
+1536,2181.0,1536_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.53897899929487,43.7526632153717,8106.177381,12848.29115,Irregular,No,No,No,Poor,Agriculture
+667,679.0,667_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.45094649590621,44.1420306908852,9764.435372,15476.63007,Irregular,No,No,No,Poor,Rangeland
+205,209.0,205_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.60641542482793,43.4955601241225,8448.653968,13391.11654,Irregular,No,No,No,Poor,Rangeland
+882,987.0,882_Sanaag.png,Dam, , ,Togdheer,Burao,9.62319735804501,47.1649831006213,4971.845959,7880.375844,Irregular,No,No,No,Nonexistent,Rangeland
+915,995.0,915_Maroodi Jeex.png,Dam, , ,Togdheer,Sheekh,9.59763280086509,44.4723798953986,6721.944211,10654.28157,Irregular,No,No,No,Nonexistent,Rangeland
+72,76.0,72_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69519652465336,43.3581294324309,20598.96494,32649.35944,Irregular,No,No,No,Poor,Rangeland
+1978,2235.0,1978_Togdheer.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.10102513673637,44.7045121069339,2158.599894,3421.380831,Irregular,No,No,No,Nonexistent,Rangeland
+698,707.0,698_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.64574730087896,43.8267858479202,2565.413868,4066.180981,Regular,Yes,No,Yes,Good,Agriculture
+572,586.0,572_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.19141849165579,43.9508165079853,13680.90546,21684.23515,Irregular,No,No,No,Poor,Rangeland
+460,521.0,460_Maroodi Jeex.png,Dam,Sayla,Sayla,Woqooyi Galbeed,Hargeysa,9.27375559467864,43.8884658202379,12617.72235,19999.08993,Irregular,No,No,No,Poor,Agriculture
+625,634.0,625_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.19283519543953,44.3829530185246,8825.453924,13988.34447,Irregular,No,No,No,Poor,Rangeland
+586,590.0,586_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.27122447420399,44.1110327743472,15123.70736,23971.07616,Regular,No,No,No,Good,Rangeland
+1445,1536.0,1445_Maroodi Jeex.png,Dam,Boodhley,Boodhley - Community,Woqooyi Galbeed,Hargeysa,9.59823403317129,43.5436062180723,26715.29222,42343.73817,Irregular,No,No,Yes,Poor,Mix-Use
+271,275.0,271_Maroodi Jeex.png,Dam,Wado-Makahil dam,Wado-Makahil,Woqooyi Galbeed,Gabiley,9.36345309986814,43.6154112704224,12903.31925,20451.76102,Regular,Yes,Yes,Yes,Good,Rangeland
+93,97.0,93_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.65480942519377,43.3911559703201,7118.590436,11282.96584,Irregular,No,No,No,Poor,Rangeland
+99,103.0,99_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62078109679968,43.4080009026757,12227.21812,19380.14073,Irregular,Yes,No,Yes,Poor,Rangeland
+124,128.0,124_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55734700586893,43.3929942059921,22576.80652,35784.23834,Irregular,No,No,No,Poor,Mix-Use
+640,649.0,640_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.49680139081897,43.8234670140316,4487.671839,7112.959865,Irregular,No,No,No,Good,Agriculture
+1515,2156.0,1515_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.59433039679153,43.7437005275255,9268.614916,14690.75464,Regular,No,Yes,No,Poor,Agriculture
+391,399.0,391_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5829051621672,43.6653822837255,13582.07822,21527.59398,Irregular,Yes,Yes,Yes,Poor,Agriculture
+1446,1537.0,1446_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.60193048301697,43.5449010832876,21328.55378,33805.75775,Regular,No,No,No,Poor,Mix-Use
+421,425.0,421_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35882650414893,43.6062865887234,8070.234994,12791.32247,Irregular,No,No,No,Poor,Agriculture
+708,718.0,708_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.67276875738796,44.2945238612051,6329.93001,10032.93907,Irregular,No,No,No,Nonexistent,Rangeland
+697,706.0,697_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.64986020296038,43.8484029624329,3528.82582,5593.188925,Regular,Yes,Yes,Yes,Good,Agriculture
+29,29.0,29_Awdal.png,Dam, , ,Awdal,Boorama,9.77070962702736,43.3450866576096,11082.15502,17565.21571,Irregular,No,No,No,Poor,Rangeland
+2202,,2202_Awdal.png,Dam, , ,Awdal,Boorama,9.77216538059584,43.3439417059044,1959.60862,3105.979662,Irregular,No,No,No,Nonexistent,Rangeland
+289,293.0,289_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47856240338254,43.5490660236549,9736.725512,15432.70994,Irregular,No,No,No,Poor,Rangeland
+706,715.0,706_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67636138650086,44.2869007652308,7993.023439,12668.94215,Irregular,No,No,No,Poor,Rangeland
+750,781.0,750_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,9.09844662175213,44.3640956225888,6637.23637,10520.01965,Irregular,No,No,No,Nonexistent,Rangeland
+165,169.0,165_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47455207641101,43.4369554564469,3291.327187,5216.753592,Irregular,No,No,No,Poor,Rangeland
+526,532.0,526_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.20664459281718,43.7936682275106,8438.068357,13374.33835,Irregular,No,No,No,Poor,Rangeland
+1327,1456.0,1327_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.73918057756674,47.6461593711476,2754.622928,4366.077342,Irregular,No,No,No,Poor,Rangeland
+273,277.0,273_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.39946577987729,43.5826512296358,6455.102756,10231.33787,Irregular,No,No,No,Poor,Rangeland
+669,683.0,669_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.48565098716807,44.0716649459747,11447.51646,18144.31359,Irregular,No,No,No,Nonexistent,Urban
+3150,,3150_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.40527902884768,43.5857768125595,2330.863502,3694.418651,Irregular,No,No,No,Poor,Agriculture
+814,958.0,814_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.74283377217837,45.6317322035505,3304.165732,5237.102685,Regular,Yes,No,No,Poor,Rangeland
+1214,1440.0,1214_Sanaag.png,Dam, , ,Woqooyi Galbeed,Hargeysa,10.2334671021387,48.3020841339337,2431.998967,3854.718362,Irregular,No,No,No,Nonexistent,Rangeland
+2613,,2613_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.74605412123664,45.6372431730263,1955.72426,3099.822953,Irregular,No,No,No,Nonexistent,Rangeland
+1528,2169.0,1528_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55013464149709,43.7674362093853,4559.116124,7226.199056,Irregular,No,No,No,Poor,Agriculture
+30,30.0,30_Awdal.png,Dam, , ,Awdal,Boorama,9.77403936056497,43.3453651243221,24646.03029,39063.95801,Irregular,No,No,No,Poor,Urban
+409,413.0,409_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.54693045740152,43.6814849674775,4932.081911,7817.349828,Irregular,No,No,No,Nonexistent,Agriculture
+879,974.0,879_Sool.png,Dam, , ,Togdheer,Burao,8.24543857255678,47.2434174386474,3825.247188,6063.016793,Regular,No,Yes,No,Poor,Rangeland
+531,535.0,531_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.44514710549009,43.5415307540241,5868.380412,9301.382953,Irregular,No,No,No,Poor,Rangeland
+955,1392.0,955_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.79099277019268,44.7483977278211,4510.496798,7149.137425,Irregular,No,No,No,Nonexistent,Rangeland
+1508,2152.0,1508_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.71162759510633,43.660352779343,5527.737389,8761.463761,Irregular,No,No,Yes,Nonexistent,Agriculture
+729,743.0,729_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.51131810081479,44.7739339158614,15158.05415,24025.51583,Regular,Yes,Yes,Yes,Poor,Rangeland
+98,102.0,98_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62932849987377,43.4150657702385,17347.78452,27496.23847,Irregular,No,No,No,Poor,Rangeland
+2206,,2206_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62717640167791,43.4135820957888,17067.55184,27052.06966,Irregular,No,No,No,Poor,Agriculture
+948,1383.0,948_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.76174677489253,44.6952548165906,6414.47901,10166.94923,Irregular,No,No,No,Nonexistent,Mix-Use
+1491,2123.0,1491_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.68610537798918,43.7213613019816,763.1399232,1209.576778,Irregular,No,No,No,Nonexistent,Agriculture
+370,374.0,370_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.515418955717,43.6276711068356,9058.833664,14358.25136,Irregular,No,No,No,Poor,Agriculture
+1498,2132.0,1498_Maroodi Jeex.png,Dam,Lafta boqorka,Lafta boqorka,Woqooyi Galbeed,Gabiley,9.63956333311532,43.5628590057149,8931.016861,14155.66172,Irregular,No,No,No,Poor,Agriculture
+1111,1424.0,1111_Togdheer.png,Dam, , ,,,8.44416235832852,46.3313354340309,27194.12155,43102.68265,Regular,No,Unsure,Yes,Poor,Rangeland
+779,932.0,779_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.38591928137594,45.2478192808906,4334.762114,6870.59795,Irregular,Yes,Yes,Yes,Poor,Rangeland
+31,31.0,31_Awdal.png,Dam, , ,Awdal,Boorama,9.77579081113043,43.3474469798151,8128.466889,12883.62002,Irregular,No,No,No,Poor,Mix-Use
+220,227.0,220_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.652779921811,43.5183066855227,2944.921596,4667.70073,Regular,No,No,No,Nonexistent,Rangeland
+2191,,2191_Awdal.png,Dam, , ,Awdal,Boorama,9.78387916796901,43.3476320058811,14907.16334,23627.85389,Regular,No,Yes,Yes,Good,Urban
+82,86.0,82_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69026092180587,43.3975618997056,7192.575972,11400.23292,Irregular,No,No,Yes,Poor,Mix-Use
+383,387.0,383_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55587310006866,43.5974601446569,12096.95153,19173.66818,Irregular,No,No,No,Poor,Agriculture
+71,75.0,71_Maroodi Jeex.png,Dam,Cadmadooni,Cadmadooni,Awdal,Boorama,9.69277511075716,43.3522871402666,10010.86149,15867.21547,Irregular,No,No,No,Poor,Rangeland
+970,1406.0,970_Togdheer.png,Dam, , ,,,9.72668813878898,45.3137984991012,16194.22031,25667.83919,Regular,Yes,Unsure,Yes,Poor,Rangeland
+1246,1449.0,1246_Sool.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.36316343321233,48.9942447270561,1112.575875,1763.432762,Irregular,No,No,No,Nonexistent,Rangeland
+380,384.0,380_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43657622842261,43.6558316160267,8184.984908,12973.20108,Regular,No,No,No,Poor,Agriculture
+766,919.0,766_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.20688708866229,45.1205162749615,4218.364503,6686.107738,Regular,Unsure,Yes,Yes,Poor,Rangeland
+704,713.0,704_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67960735758958,44.0231940911234,10711.6072,16977.89741,Irregular,No,No,No,Poor,Rangeland
+1500,2145.0,1500_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69133009271403,43.597066973867,7629.273823,12092.39901,Irregular,No,No,No,Nonexistent,Agriculture
+2167,,2167_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.68289886313282,43.5969769993099,12968.27946,20554.72295,Irregular,No,No,No,Poor,Agriculture
+2172,,2172_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.69549334056147,43.5945063709355,4549.011268,7210.18286,Irregular,No,No,No,Nonexistent,Agriculture
+455,459.0,455_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.39107726512668,43.8601720028092,20584.33731,32626.17464,Irregular,Yes,No,No,Poor,Agriculture
+693,701.0,693_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.68562908960749,43.8456238578787,1591.033862,2521.788672,Regular,No,No,Yes,Poor,Agriculture
+954,1391.0,954_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.79077662611648,44.7455011716363,6569.233214,10412.23464,Irregular,No,No,No,Nonexistent,Rangeland
+272,276.0,272_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.39299301304389,43.5613352518394,6586.322464,10439.32111,Irregular,No,No,No,Poor,Rangeland
+654,664.0,654_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.55984524047705,43.8468256255793,8316.119349,13181.04917,Irregular,No,No,No,Poor,Agriculture
+714,724.0,714_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.71008496435318,44.3711052098996,56445.78649,89466.57159,Regular,No,No,Unsure,Poor,Rangeland
+964,1400.0,964_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.90688963001069,44.9870763067961,6568.077346,10410.40259,Regular,Yes,No,Unsure,Poor,Rangeland
+1507,2151.0,1507_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.66112158816316,43.6179707126575,13453.43154,21323.68899,Irregular,No,No,Yes,Nonexistent,Agriculture
+691,699.0,691_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.69665039334231,43.7798797199194,3750.323418,5944.262618,Irregular,No,No,No,Nonexistent,Agriculture
+634,643.0,634_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.45241277300752,43.7597155911871,4651.443393,7372.537777,Irregular,No,No,No,Poor,Agriculture
+1427,1518.0,1427_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.36135496538313,43.5874501644255,3817.692543,6051.04268,Irregular,No,No,No,Nonexistent,Agriculture
+3153,,3153_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.36082792193705,43.5881937852693,2875.060653,4556.971135,Irregular,No,No,No,Nonexistent,Agriculture
+950,1387.0,950_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.77085078673813,44.7167204169279,9638.616589,15277.20729,Irregular,No,No,No,Nonexistent,Rangeland
+994,1418.0,994_Togdheer.png,Dam, , ,,,9.82128010828042,45.4036687694334,15829.69681,25090.06945,Irregular,No,No,No,Nonexistent,Rangeland
+1096,1423.0,1096_Togdheer.png,Dam, , ,,,8.49832359057443,46.3383165164034,19255.45012,30519.88844,Irregular,No,No,No,Nonexistent,Rangeland
+1094,1422.0,1094_Togdheer.png,Dam, , ,,,8.51876700748395,46.3595150947077,19799.61797,31382.39448,Irregular,No,No,No,Nonexistent,Rangeland
+66,70.0,66_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.6930774003244,43.3276900851481,10581.68881,16771.97676,Irregular,No,No,No,Poor,Rangeland
+747,774.0,747_Maroodi Jeex.png,Dam,Bali Kaliil,Bali Kaliil,Togdheer,Burao,9.083755384394,44.4974507163068,4764.369666,7551.52592,Irregular,No,No,No,Nonexistent,Rangeland
+424,428.0,424_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.42196183323154,43.6605720589211,2370.892722,3757.864964,Irregular,No,No,No,Poor,Agriculture
+382,386.0,382_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.47408824596273,43.6646234410686,6900.519078,10937.32274,Irregular,No,No,No,Poor,Agriculture
+1230,1446.0,1230_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,11.2911075796572,49.1823427594175,6385.038308,10120.28572,Irregular,No,No,No,Nonexistent,Urban
+397,409.0,397_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57281364882061,43.6926183425557,10974.72571,17394.94025,Irregular,No,Yes,No,Poor,Agriculture
+3183,,3183_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57906201216106,43.6948150394555,9485.284595,15034.17608,Irregular,No,No,No,Poor,Agriculture
+732,746.0,732_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.31239210799976,44.9121252772065,5457.530776,8650.18628,Irregular,No,No,No,Nonexistent,Rangeland
+1545,2192.0,1545_Maroodi Jeex.png,Dam, , ,Awdal,Baki,9.51048021730869,43.6723187839718,6199.822273,9826.718303,Irregular,No,No,No,Nonexistent,Agriculture
+1404,1487.0,1404_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.36975849435273,43.5558570304054,1983.686971,3144.14385,Irregular,No,No,No,Nonexistent,Agriculture
+45,49.0,45_Maroodi Jeex.png,Dam,Illinta dam,Illinta,Awdal,Boorama,9.77618468022061,43.5329526066991,6769.311459,10729.35866,Regular,Yes,Yes,Yes,Good,Agriculture
+27,27.0,27_Awdal.png,Dam, , ,Awdal,Boorama,9.76298251104848,43.319710034293,5499.766882,8717.130509,Irregular,No,No,No,Poor,Mix-Use
+70,74.0,70_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.69333645373283,43.3436335262851,6502.275961,10306.1074,Irregular,No,No,No,Poor,Rangeland
+711,721.0,711_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.68387033737279,44.2938590322964,8019.209331,12710.44679,Irregular,No,No,No,Poor,Rangeland
+366,370.0,366_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.43824025380139,43.6070367617895,10237.22482,16226.00133,Irregular,No,No,No,Poor,Agriculture
+459,520.0,459_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.32933322530608,43.8814403942148,19670.43963,31177.64681,Irregular,No,No,No,Nonexistent,Rangeland
+206,210.0,206_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.61355734580545,43.4873641968573,6069.840497,9620.697188,Irregular,No,No,No,Poor,Rangeland
+1424,1511.0,1424_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.41310649580013,43.4703964733743,2715.07492,4303.393749,Irregular,No,No,No,Nonexistent,Mix-Use
+700,709.0,700_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.67560359065067,43.8364560284142,10203.52484,16172.58688,Irregular,No,No,No,Poor,Agriculture
+1430,1520.0,1430_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35699090657886,43.6134289218787,3875.06706,6141.98129,Irregular,No,No,No,Nonexistent,Agriculture
+149,153.0,149_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.48679573701772,43.4388192782159,7711.497512,12222.72356,Irregular,No,No,No,Poor,Mix-Use
+1428,1519.0,1428_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35799619001004,43.6090557886809,4225.47108,6697.371661,Irregular,No,No,No,Nonexistent,Agriculture
+80,84.0,80_Maroodi Jeex.png,Dam,Ilkawayne,Ilkawayne,Woqooyi Galbeed,Gabiley,9.68961455599981,43.4047509071479,11369.65564,18020.90418,Irregular,No,No,No,Poor,Mix-Use
+1277,1454.0,1277_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.80118676121438,47.9471562689758,3963.925911,6282.82257,Regular,No,No,No,Poor,Rangeland
+530,534.0,530_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.44014638131772,43.5389764499581,8604.421823,13638.00859,Irregular,No,No,No,Poor,Rangeland
+173,177.0,173_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.56296153777325,43.4843779304913,14556.77151,23072.48285,Regular,No,No,No,Poor,Agriculture
+782,940.0,782_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50281242140128,45.4718254780362,4291.485727,6802.004877,Irregular,No,No,Yes,Nonexistent,Rangeland
+1243,1448.0,1243_Sool.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.3644328262814,48.9990327684631,1249.429395,1980.345592,Irregular,No,No,No,Nonexistent,Rangeland
+668,682.0,668_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.45983407236778,44.1008751283589,13293.56378,21070.2986,Irregular,Yes,No,Yes,Good,Rangeland
+95,99.0,95_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.75044039170844,43.432176900636,9327.696603,14784.39912,Irregular,No,No,Yes,Poor,Mix-Use
+1529,2171.0,1529_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.50899062796373,43.7573714222855,5528.431053,8762.563219,Irregular,No,Unsure,No,Poor,Agriculture
+2247,,2247_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.50939238671564,43.757022044065,828.3311974,1312.904948,Irregular,No,No,No,Poor,Agriculture
+166,170.0,166_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55199049056268,43.4658893765097,19430.43755,30797.24352,Irregular,No,No,No,Poor,Rangeland
+742,765.0,742_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,8.84017623679282,44.4890892706428,5084.978174,8059.690406,Irregular,No,No,No,Poor,Rangeland
+1544,2191.0,1544_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.52087145830878,43.6674903073379,2380.404291,3772.940801,Irregular,No,No,No,Nonexistent,Agriculture
+1680,2204.0,1680_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.19516724694562,44.1633155246812,448.7692337,711.2992354,Irregular,No,No,No,Nonexistent,Rangeland
+1452,1543.0,1452_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5777220591899,43.5739102453658,7420.426164,11761.37547,Irregular,No,Yes,No,Poor,Agriculture
+1549,2197.0,1549_Togdheer.png,Dam, , ,Awdal,Boorama,9.01728921151138,44.9676126724585,13968.1239,22139.47639,Regular,No,No,Yes,Poor,Rangeland
+1189,1436.0,1189_Sanaag.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.80883427216255,48.3185964116099,8633.116359,13683.48943,Regular,No,Unsure,No,Poor,Rangeland
+971,1407.0,971_Togdheer.png,Dam, , ,,,9.72205459034618,45.3182750237776,11198.39041,17749.44881,Irregular,No,No,No,Poor,Rangeland
+97,101.0,97_Maroodi Jeex.png,Dam,Private dam 97,withheld,Woqooyi Galbeed,Gabiley,9.64634913684239,43.4045103306147,12890.22764,20431.01082,Irregular,No,No,No,Poor,Mix-Use
+1134,1433.0,1134_Sool.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.12491313061099,48.3964377116659,4882.16821,7738.236613,Irregular,No,No,No,Nonexistent,Rangeland
+1526,2167.0,1526_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5685019343464,43.7592913872268,6781.593071,10748.82502,Irregular,No,No,No,Nonexistent,Agriculture
+628,637.0,628_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.33714010885359,44.2663752917456,1369.524343,2170.696083,Irregular,Unsure,No,No,Poor,Rangeland
+788,950.0,788_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.98305754177732,45.3589410602912,4964143.771,7868167.877,Irregular,No,No,No,Nonexistent,Rangeland
+975,1411.0,975_Togdheer.png,Dam, , ,,,9.1527555088607,44.8496572842158,7395.255821,11721.48048,Irregular,Yes,Yes,Yes,Poor,Rangeland
+379,383.0,379_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49096374397242,43.6602223316596,4563.163402,7232.613992,Irregular,No,No,No,Poor,Agriculture
+759,786.0,759_Togdheer.png,Dam,Gudubi,Gudubi,Togdheer,Burao,8.81774892462988,44.9912659483916,10370.22867,16436.81244,Irregular,No,No,No,Poor,Rangeland
+36,36.0,36_Awdal.png,Dam, , ,Awdal,Baki,9.83392415363135,43.3407424763828,6706.934508,10630.49119,Irregular,No,No,No,Poor,Rangeland
+347,351.0,347_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53504123291115,43.543203673503,2347.78065,3721.232331,Irregular,No,No,No,Poor,Agriculture
+1449,1540.0,1449_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57985758641594,43.553676963268,10103.20114,16013.5738,Irregular,No,Yes,No,Poor,Agriculture
+851,970.0,851_Togdheer.png,Dam, , ,Togdheer,Burao,8.58257439420585,46.3867521389148,15754.54172,24970.94862,Regular,No,No,No,Poor,Rangeland
+1510,2154.0,1510_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.58176546263451,43.9248759766753,7126.843836,11296.04748,Irregular,No,No,No,Nonexistent,Agriculture
+588,593.0,588_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.2797523181518,44.112982451074,13191.78664,20908.98183,Irregular,No,No,No,Poor,Rangeland
+1451,1542.0,1451_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.57528752697613,43.5770859094972,9791.972669,15520.27668,Irregular,No,No,No,Poor,Agriculture
+686,694.0,686_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.69915829218679,43.7248058995412,28978.48928,45930.90551,Irregular,No,No,No,Poor,Agriculture
+148,152.0,148_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.49011247095268,43.4437163156331,7128.889324,11299.28958,Irregular,No,No,No,Poor,Mix-Use
+758,785.0,758_Togdheer.png,Dam, , ,Togdheer,Burao,8.69912675931458,44.9248086929999,10121.50972,16042.59291,Regular,Yes,Yes,Yes,Poor,Rangeland
+1681,2205.0,1681_Maroodi Jeex.png,Dam, , ,,,9.12400653211899,44.1873825949088,32137.74279,50938.32233,Regular,Yes,Yes,Yes,Good,Rangeland
+385,390.0,385_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54148333549019,43.6044862669529,9657.214147,15306.68442,Irregular,No,No,No,Poor,Agriculture
+810,956.0,810_Togdheer.png,Dam,Dhoqoshay,Dhoqoshay,Woqooyi Galbeed,Hargeysa,8.50903441477589,45.7093056058079,12335.71323,19552.10547,Regular,No,No,Yes,Poor,Rangeland
+1440,1531.0,1440_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.44171085842677,43.6842248164076,1447.140694,2293.718001,Irregular,No,No,No,Nonexistent,Agriculture
+48,52.0,48_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.77779387611572,43.4452975281254,6641.519431,10526.8083,Irregular,No,No,No,Poor,Rangeland
+423,427.0,423_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35960353445389,43.5964024985876,7626.462182,12087.94256,Irregular,No,No,No,Poor,Agriculture
+701,710.0,701_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.68273504013022,43.9854770710757,6742.213301,10686.40808,Irregular,No,No,No,Poor,Agriculture
+959,1396.0,959_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.78689453707408,44.7003733703142,3068.437021,4863.472678,Irregular,No,No,No,Nonexistent,Rangeland
+169,173.0,169_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.559662273672,43.4639338087931,16930.38042,26834.65296,Irregular,No,No,No,Poor,Agriculture
+620,631.0,620_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.03857934958048,44.2145458527183,926.8839993,1469.111139,Regular,Yes,Yes,No,Good,Rangeland
+661,669.0,661_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.45037509391419,43.9534803636645,10283.25355,16298.95688,Irregular,No,No,No,Nonexistent,Agriculture
+947,1382.0,947_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.75770046476221,44.7061933467852,2846.478946,4511.669129,Irregular,No,No,No,Nonexistent,Mix-Use
+1444,1535.0,1444_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.39430656977983,43.5372272038744,5371.508819,8513.841478,Irregular,No,No,No,Poor,Agriculture
+21,21.0,21_Awdal.png,Dam, , ,Awdal,Boorama,9.81565452667436,43.2723220382931,8074.375382,12797.88498,Irregular,No,No,No,Poor,Rangeland
+390,398.0,390_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.56608388126169,43.6727995657516,12578.44894,19936.84157,Irregular,No,No,No,Poor,Agriculture
+1182,1435.0,1182_Sanaag.png,Dam, , ,,,9.74246640338428,48.2953590249162,6665.276202,10564.46278,Irregular,No,No,No,Nonexistent,Rangeland
+207,211.0,207_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.60809397792134,43.4983337572832,2786.908998,4417.250762,Irregular,No,No,No,Poor,Rangeland
+631,639.0,631_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.38989545990749,44.1263745667227,17368.54659,27529.14635,Irregular,No,No,Yes,Poor,Agriculture
+1405,1488.0,1405_Unknown.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.36997765179712,43.5565565426421,5325.850596,8441.473195,Irregular,No,No,No,Nonexistent,Agriculture
+781,934.0,781_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.4930237830343,45.472056661872,16755.87832,26558.06714,Irregular,No,No,No,Nonexistent,Rangeland
+1252,1452.0,1252_Sool.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.17429880580617,48.9018551866205,4161.869718,6596.563502,Regular,No,No,No,Poor,Rangeland
+1193,1439.0,1193_Sanaag.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.97569058024462,48.102014713365,1038.390097,1645.848304,Irregular,No,No,No,Nonexistent,Rangeland
+1376,1462.0,1376_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,10.0285438505246,47.7598168463066,18558.29505,29414.89766,Regular,No,No,No,Poor,Rangeland
+699,708.0,699_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.65776710325834,43.8289128727081,9900.532511,15692.34403,Irregular,No,No,No,Poor,Agriculture
+1181,1434.0,1181_Sanaag.png,Dam, , ,,,9.73993622112464,48.304639664202,11564.19772,18329.25339,Irregular,No,No,No,Nonexistent,Rangeland
+979,1413.0,979_Togdheer.png,Dam, , ,,,9.32114342446,44.7704707869703,10636.26666,16858.48265,Regular,No,No,No,Poor,Rangeland
+1535,2180.0,1535_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.5219874896924,43.7572488735039,14049.11696,22267.85038,Irregular,No,No,No,Poor,Agriculture
+1489,2121.0,1489_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.62800008718214,43.6516634366878,3493.798852,5537.67118,Irregular,No,No,No,Nonexistent,Agriculture
+212,221.0,212_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62365399418447,43.5126201386644,6474.682298,10262.37144,Irregular,No,No,No,Poor,Rangeland
+1537,2182.0,1537_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.54351524649312,43.7538525504567,4833.450715,7661.019384,Irregular,No,No,No,Poor,Agriculture
+1191,1437.0,1191_Sanaag.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.97483188001954,48.1091630922411,634.2942655,1005.356411,Irregular,No,No,No,Nonexistent,Rangeland
+952,1389.0,952_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.78267188815919,44.7125447193324,7520.756004,11920.39827,Irregular,No,No,No,Nonexistent,Rangeland
+1431,1521.0,1431_Unknown.png,Dam,Sabowanaag 2 dam, ,Woqooyi Galbeed,Hargeysa,9.35730602610064,43.614723094143,4227.674935,6700.864773,Irregular,No,No,No,Nonexistent,Agriculture
+381,385.0,381_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49932214786313,43.6639722167957,19378.38532,30714.74073,Irregular,No,No,No,Poor,Agriculture
+627,636.0,627_Maroodi Jeex.png,Dam, ,Arawelo,Woqooyi Galbeed,Hargeysa,9.3269249121844,44.2416434141755,13540.53655,21461.75043,Irregular,No,No,No,Poor,Rangeland
+208,212.0,208_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.61658448608874,43.4898107375755,1792.148956,2840.556095,Irregular,No,No,No,Poor,Rangeland
+2216,,2216_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.62004240295911,43.4956976509448,3351.244118,5311.721927,Irregular,No,No,No,Nonexistent,Agriculture
+1278,1455.0,1278_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.79938633596138,47.9421276393211,802.2464002,1271.560544,Regular,No,No,No,Poor,Rangeland
+662,670.0,662_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.45598463392374,43.9501933597707,9636.277274,15273.49948,Irregular,No,No,No,Poor,Agriculture
+769,929.0,769_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.36988670235377,45.0839636680786,15362.83692,24350.09652,Irregular,No,No,No,Poor,Rangeland
+371,375.0,371_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.50323137455457,43.6407978045036,4505.857899,7141.78477,Irregular,No,No,No,Poor,Agriculture
+687,695.0,687_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.72488982500627,43.6711461830099,186764.6684,296021.9995,Irregular,No,No,Yes,Good,Agriculture
+765,918.0,765_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.47095604115243,44.8995902470087,9035.619877,14321.45751,Irregular,Yes,Yes,Yes,Poor,Rangeland
+12,12.0,12_Awdal.png,Dam, , ,Awdal,Boorama,9.92788448606864,43.1103127375275,13388.10989,21220.15418,Irregular,No,No,No,Poor,Mix-Use
+2073,2917.0,2073_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,9.64890073850029,44.5726182366506,15128.80481,23979.15562,Irregular,No,No,No,Poor,Rangeland
+650,659.0,650_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.52924208047508,43.8591083081209,8305.194206,13163.73282,Irregular,No,No,No,Poor,Agriculture
+953,1390.0,953_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.78963591918837,44.7319854241467,4955.055625,7853.763165,Irregular,No,No,No,Nonexistent,Rangeland
+1218,1442.0,1218_Sanaag.png,Dam, , ,Woqooyi Galbeed,Hargeysa,10.4794145633564,47.9640489178433,896.1385073,1420.379534,Irregular,No,No,No,Nonexistent,Rangeland
+666,674.0,666_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40973040843397,44.0943121257594,10847.15344,17192.7382,Irregular,No,No,No,Good,Rangeland
+716,726.0,716_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.81998071835652,44.2346819962693,6411.456177,10162.15804,Irregular,No,No,No,Poor,Rangeland
+636,645.0,636_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.49072264723591,43.8004906982261,5940.196213,9415.210998,Irregular,No,No,Unsure,Good,Agriculture
+774,931.0,774_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.23900843854385,45.2835829165005,7614.527348,12069.02585,Irregular,No,No,Yes,Poor,Rangeland
+780,933.0,780_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.54656572241795,45.4005194584265,879.8541284,1394.568793,Irregular,Yes,No,No,Poor,Rangeland
+18,18.0,18_Awdal.png,Dam, , ,Awdal,Boorama,9.92977341952603,43.1646388583447,4007.898032,6352.518381,Irregular,No,No,No,Poor,Urban
+1546,2194.0,1546_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.52445881642209,43.6610024153179,6560.707403,10398.72123,Irregular,No,No,No,Poor,Agriculture
+2175,,2175_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.53254954413578,43.6609838879947,6971.652317,11050.06892,Regular,No,Yes,No,Poor,Agriculture
+745,768.0,745_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.07188546701987,44.6620729108692,11800.76372,18704.2105,Irregular,No,No,No,Poor,Rangeland
+2122,3059.0,2122_Maroodi Jeex.png,Dam, , ,Togdheer,Burao,9.76829814076399,44.0214879926151,15069.06697,23884.47115,Irregular,No,No,No,Poor,Agriculture
+821,960.0,821_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.67127873361993,45.9078490508338,80928.84792,128272.224,Irregular,No,No,No,Nonexistent,Rangeland
+1654,2202.0,1654_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.23834998792933,44.0624992395738,8003.445847,12685.46167,Irregular,No,No,No,Nonexistent,Rangeland
+943,1380.0,943_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.74219237269254,44.5926372538719,8846.64122,14021.92633,Irregular,No,No,No,Nonexistent,Rangeland
+1548,2196.0,1548_Awdal.png,Dam, , ,Awdal,Boorama,10.2059686479379,43.1049479537101,14494.743,22974.16766,Irregular,No,No,No,Poor,Agriculture
+41,41.0,41_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.76651706690712,43.3880051966467,6650.95936,10541.77059,Irregular,No,No,No,Poor,Rangeland
+458,519.0,458_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.34337213522545,43.8341277043026,8308.376708,13168.77708,Irregular,No,No,No,Nonexistent,Urban
+951,1388.0,951_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.76782820571314,44.7200168240539,3010.734994,4772.014965,Irregular,No,No,No,Nonexistent,Rangeland
+688,696.0,688_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.6859050685497,43.7905445365776,4923.845929,7804.295797,Irregular,Yes,No,Yes,Good,Agriculture
+1112,1425.0,1112_Togdheer.png,Dam, , ,,,8.29283457421386,46.3533363754408,128827.209,204191.1263,Irregular,No,No,No,Nonexistent,Rangeland
+674,688.0,674_Maroodi Jeex.png,Dam,Abaarso,Abaarso,Woqooyi Galbeed,Gabiley,9.59893219381714,43.8579191124855,7738.347963,12265.28152,Irregular,No,No,No,Poor,Agriculture
+426,430.0,426_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.44657708908477,43.7436370928698,5563.44745,8818.064208,Irregular,No,No,Yes,Nonexistent,Agriculture
+672,686.0,672_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.49622741739463,44.069125350187,4940.072209,7830.014451,Irregular,No,No,No,Nonexistent,Urban
+386,391.0,386_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.53574657654967,43.6103147496405,10591.91452,16788.18452,Irregular,No,No,No,Poor,Agriculture
+1726,2209.0,1726_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.08462988469597,44.4864299979192,16577.15923,26274.79738,Regular,Yes,Yes,Yes,Good,Rangeland
+786,949.0,786_Togdheer.png,Dam,Yiroowe,Yiroowe - dam 2,Woqooyi Galbeed,Hargeysa,9.40932173540329,45.6836717002654,23850.50103,37803.04414,Irregular,No,No,No,Nonexistent,Rangeland
+13,13.0,13_Awdal.png,Dam, , ,Awdal,Boorama,9.91982225250177,43.1405831122697,35316.42377,55976.53167,Irregular,No,No,No,Good,Rangeland
+519,523.0,519_Maroodi Jeex.png,Dam,Mega,Faroweyne - Mega dam,Woqooyi Galbeed,Hargeysa,9.31015064934618,43.7330873953767,23165.3787,36717.12523,Regular,No,No,No,Poor,Rangeland
+425,429.0,425_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.42581454674832,43.656047382571,6089.478146,9651.822862,Irregular,No,No,No,Poor,Agriculture
+16,16.0,16_Awdal.png,Dam, , ,Awdal,Boorama,9.9700602026136,43.1451925054197,12472.16855,19768.38716,Irregular,No,No,No,Poor,Agriculture
+945,1381.0,945_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.74652490144132,44.5860018661388,13984.06423,22164.7418,Irregular,No,No,No,Nonexistent,Rangeland
+633,641.0,633_Maroodi Jeex.png,Dam,Tirfacle,Tirfacle,Woqooyi Galbeed,Hargeysa,9.40863883745407,44.0343074381467,4970.250892,7877.847664,Irregular,No,No,No,Poor,Rangeland
+3169,,3169_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40613896274862,44.0343047077918,7511.82637,11906.2448,Regular,No,No,No,Poor,Agriculture
+3170,,3170_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.40560195458994,44.0264500487539,4140.548626,6562.769572,Irregular,No,No,No,Poor,Agriculture
+1423,1510.0,1423_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.39821005760716,43.4882176767697,12404.26874,19660.76595,Irregular,No,No,No,Nonexistent,Agriculture
+659,668.0,659_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.44047048695574,43.9449859066551,5354.488034,8486.863533,Regular,Yes,Yes,Yes,Good,Agriculture
+715,725.0,715_Maroodi Jeex.png,Dam, , ,Togdheer,Oodweyne,9.69249820669779,44.3462731932356,3783.693015,5997.153429,Irregular,No,No,Yes,Poor,Rangeland
+1333,1458.0,1333_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.84088747093206,47.3055263016462,2077.955322,3293.559186,Irregular,No,No,No,Poor,Rangeland
+673,687.0,673_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.61168052890756,43.8848318675661,12868.85747,20397.1391,Irregular,No,No,No,Poor,Agriculture
+653,663.0,653_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.53904177288516,43.8302661565995,8019.170853,12710.3858,Irregular,No,No,No,Poor,Agriculture
+682,690.0,682_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.6599951770418,43.7418643586214,4271.005963,6769.544451,Regular,No,No,No,Poor,Agriculture
+4,4.0,4_Awdal.png,Dam,Qolujeed,Qolujeed,Awdal,Boorama,10.0954906158247,43.0140106990674,15057.85012,23866.69243,Regular,No,No,No,Poor,Rangeland
+1509,2153.0,1509_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.7132928498042,43.6636950793869,4092.747192,6487.0043,Irregular,No,No,No,Nonexistent,Agriculture
+585,589.0,585_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.25181581945121,44.0259003553698,4473.704901,7090.822268,Irregular,No,No,No,Poor,Rangeland
+648,657.0,648_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.52125253732779,43.8727117835407,6080.19228,9637.104763,Regular,No,No,No,Poor,Agriculture
+683,691.0,683_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.68444853379819,43.7070228995496,4681.299549,7419.859784,Irregular,No,No,No,Poor,Agriculture
+1133,1432.0,1133_Sool.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.17775238354677,48.4618833294391,12022.91439,19056.31931,Regular,No,No,Yes,Poor,Rangeland
+1550,2198.0,1550_Togdheer.png,Dam, , ,Awdal,Boorama,9.02059748675641,44.9671865305585,10595.58486,16794.002,Irregular,No,No,No,Nonexistent,Rangeland
+384,388.0,384_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55575258226861,43.5917825177585,4961.520357,7864.009767,Irregular,No,No,No,Poor,Agriculture
+1219,1443.0,1219_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,10.4824507994635,47.9637102018387,3950.527875,6261.586682,Irregular,No,No,No,Nonexistent,Rangeland
+783,941.0,783_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.50569930715752,45.5068961213497,1774.544796,2812.653501,Irregular,No,No,Unsure,Nonexistent,Rangeland
+26,26.0,26_Awdal.png,Dam, , ,Awdal,Boorama,9.76619298835425,43.3300108563475,6920.755057,10969.39677,Irregular,Yes,No,Yes,Good,Mix-Use
+768,921.0,768_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35623947142201,45.0702070217997,3877.16641,6145.30876,Regular,Yes,No,Yes,Poor,Rangeland
+958,1395.0,958_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.78577106074728,44.7042606853088,3389.901191,5372.993388,Irregular,No,No,No,Nonexistent,Rangeland
+811,957.0,811_Togdheer.png,Dam,Bisiqa,Bisiqa,Woqooyi Galbeed,Hargeysa,8.69593181176895,45.4680401482181,18474.61278,29282.26126,Regular,Yes,Yes,Yes,Poor,Rangeland
+1216,1441.0,1216_Sanaag.png,Dam, , ,Woqooyi Galbeed,Hargeysa,10.2509028721055,48.3201552176871,25364.35356,40202.50039,Regular,Yes,No,Yes,Poor,Rangeland
+1696,2206.0,1696_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.13279211944414,44.2874867756122,2568.066608,4070.385574,Irregular,No,No,No,Nonexistent,Rangeland
+995,1419.0,995_Togdheer.png,Dam,Boodhley dam,Boodhley - World Vision,,,9.80068834815478,45.5704216890398,9888.939063,15673.96841,Regular,Yes,Yes,Yes,Poor,Rangeland
+643,651.0,643_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.51541323640306,43.7918677075989,18768.82459,29748.58697,Irregular,No,No,No,Poor,Agriculture
+1426,1517.0,1426_Unknown.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.35999662741218,43.5914182464398,8204.42162,13004.00827,Irregular,No,No,No,Nonexistent,Agriculture
+1539,2186.0,1539_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.5484993954338,43.7563479387665,1920.55552,3044.0805,Irregular,No,No,No,Nonexistent,Agriculture
+665,673.0,665_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.389659528979,44.1391137827592,21373.23911,33876.58399,Irregular,No,No,No,Poor,Rangeland
+17,17.0,17_Awdal.png,Dam, , ,Awdal,Boorama,9.95505631541967,43.2360459604922,4482.052806,7104.053697,Irregular,No,No,Yes,Poor,Mix-Use
+957,1394.0,957_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.78540848527033,44.7826953832091,1200.222992,1902.353442,Regular,Unsure,No,No,Poor,Mix-Use
+434,438.0,434_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.96505176765726,44.7189822100796,4782.977338,7581.019081,Regular,Yes,Yes,Yes,Good,Rangeland
+966,1402.0,966_Togdheer.png,Dam, , ,,,9.38749595707863,45.1586560778753,4614.564829,7314.085254,Regular,Yes,Yes,Unsure,Poor,Rangeland
+949,1384.0,949_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.76116052803236,44.7019255433299,9186.407599,14560.45604,Irregular,No,No,No,Nonexistent,Rangeland
+815,959.0,815_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.73229187466155,45.6431550511483,6332.621559,10037.20517,Regular,Yes,Yes,Yes,Poor,Rangeland
+641,650.0,641_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.52057388606804,43.8153631486454,11617.61328,18413.91706,Irregular,No,No,No,Nonexistent,Agriculture
+694,702.0,694_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.68335058454767,43.8569750861393,6873.772918,10894.93007,Irregular,No,No,No,Nonexistent,Agriculture
+657,666.0,657_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.51235859150222,43.9200909052331,8527.740315,13516.4684,Irregular,No,No,No,Good,Agriculture
+690,698.0,690_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.69508871995106,43.7776730551674,10935.04368,17332.04423,Irregular,No,No,No,Poor,Agriculture
+518,522.0,518_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.27606494623875,43.8471173408479,8031.774628,12730.36278,Irregular,No,No,No,Poor,Rangeland
+387,396.0,387_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.54634846029356,43.6159826536417,5538.99345,8779.304618,Irregular,No,No,No,Poor,Agriculture
+1543,2190.0,1543_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.51883064678448,43.6635155074876,5723.30893,9071.444653,Irregular,No,No,Yes,Nonexistent,Agriculture
+770,930.0,770_Togdheer.png,Dam, , ,Woqooyi Galbeed,Hargeysa,8.95196018718272,44.9475392035364,4279.060763,6782.31131,Irregular,No,No,No,Poor,Rangeland
+671,685.0,671_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.50013857562366,44.0553578784114,6836.796077,10836.32178,Irregular,No,No,No,Nonexistent,Urban
+632,640.0,632_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.38794157440489,44.0570242191523,8521.274488,13506.22006,Regular,No,No,No,Poor,Rangeland
+656,665.0,656_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.56855582913624,43.8377648875651,5428.629153,8604.377208,Irregular,No,No,No,Poor,Agriculture
+626,635.0,626_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.29359037187879,44.2383333593574,6897.702918,10932.85912,Irregular,No,No,No,Poor,Agriculture
+679,689.0,679_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.55149442632852,43.7329366948525,4926.49127,7808.488662,Irregular,No,No,No,Nonexistent,Agriculture
+629,638.0,629_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.39526544397223,44.2334996597173,9615.865431,15241.14671,Irregular,No,No,No,Poor,Rangeland
+1223,1445.0,1223_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,10.7694446865485,48.4383017715233,10400.1386,16484.21969,Regular,Yes,No,Unsure,Poor,Rangeland
+658,667.0,658_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.51988281624027,43.9608329666879,8906.532642,14116.85424,Irregular,No,No,No,Poor,Rangeland
+848,968.0,848_Togdheer.png,Dam, , ,Togdheer,Burao,8.54146648138521,46.3641680871918,1377.315343,2183.044819,Irregular,No,No,No,Nonexistent,Rangeland
+649,658.0,649_Maroodi Jeex.png,Dam,Sheekh Mooldhe dam, ,Woqooyi Galbeed,Hargeysa,9.51411588049215,43.8915648328444,2717.387433,4307.059082,Irregular,No,No,No,Poor,Agriculture
+9,9.0,9_Awdal.png,Dam, , ,Awdal,Boorama,10.0452240586644,43.0677530272795,16949.05154,26864.24669,Irregular,No,No,Yes,Poor,Rangeland
+1988,2236.0,1988_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,8.90480323936602,44.5317429898587,5852.700604,9276.530457,Irregular,No,No,No,Nonexistent,Rangeland
+647,656.0,647_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.51979825600875,43.8794737059743,9212.37226,14601.61003,Irregular,No,No,No,Poor,Agriculture
+1542,2189.0,1542_Maroodi Jeex.png,Dam, , ,Awdal,Boorama,9.51493203524369,43.6574341382675,5593.786133,8866.15102,Irregular,No,No,No,Nonexistent,Agriculture
+37,37.0,37_Awdal.png,Dam, , ,Awdal,Baki,9.82179325231764,43.3482978195903,4029.948711,6387.468706,Irregular,No,No,No,Poor,Rangeland
+670,684.0,670_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.4783979623824,44.0538292788323,14651.6119,23222.80486,Irregular,No,No,No,Poor,Rangeland
+40,40.0,40_Maroodi Jeex.png,Dam, , ,Awdal,Baki,9.82552059474615,43.4139303461792,4984.388616,7900.255956,Irregular,No,No,No,Poor,Rangeland
+695,703.0,695_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.68148586486691,43.887302149887,8200.33762,12997.53513,Irregular,No,No,No,Poor,Agriculture
+15,15.0,15_Awdal.png,Dam, , ,Awdal,Boorama,9.96412238919206,43.1707891038506,10069.70073,15960.47566,Irregular,No,No,No,Poor,Rangeland
+696,704.0,696_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Hargeysa,9.68704594323148,43.8886625086447,7487.530673,11867.73612,Irregular,No,No,No,Poor,Rangeland
+38,38.0,38_Awdal.png,Dam, , ,Awdal,Boorama,9.84458824063975,43.324660358435,1946.216223,3084.752713,Irregular,No,No,No,Poor,Rangeland
+1330,1457.0,1330_Sanaag.png,Dam, , ,Woqooyi Galbeed,Gabiley,9.75230614097667,47.6613375312724,18219.99109,28878.68588,Regular,No,No,No,Poor,Rangeland
+2009,2237.0,2009_Maroodi Jeex.png,Dam, , ,Woqooyi Galbeed,Gabiley,8.97774498846163,44.4060577859791,10467.18205,16590.48355,Irregular,No,No,No,Poor,Rangeland
+2162,,2162_Maroodi Jeex.png,Dam, , ,,,9.63304566848108,43.5478597159939,8780.679071,13917.37633,Irregular,No,No,No,Poor,Urban
+2163,,2163_Maroodi Jeex.png,Dam, , ,,,9.65654242074632,43.5514134401758,12404.45795,19661.06585,Regular,No,No,No,Poor,Agriculture
+2164,,2164_Maroodi Jeex.png,Dam, , ,,,9.66799499384061,43.5679553237716,6629.612813,10507.93631,Regular,No,No,No,Poor,Agriculture
+2165,,2165_Maroodi Jeex.png,Dam, , ,,,9.66987243841018,43.5705301924027,4526.646207,7174.734237,Irregular,No,No,No,Poor,Urban
+2166,,2166_Maroodi Jeex.png,Dam, , ,,,9.66851285888383,43.5685433165397,4914.250808,7789.087531,Irregular,No,No,No,Poor,Agriculture
+2168,,2168_Maroodi Jeex.png,Dam, , ,,,9.68238342110884,43.5922721083588,1324.614667,2099.514247,Irregular,No,No,No,Nonexistent,Agriculture
+2169,,2169_Maroodi Jeex.png,Dam, , ,,,9.68177437212335,43.5918341536226,3286.150188,5208.548047,Irregular,No,No,No,Good,Agriculture
+2171,,2171_Maroodi Jeex.png,Dam, , ,,,9.68138845814258,43.5902908972124,2142.38318,3395.677341,Irregular,No,No,No,Poor,Agriculture
+2173,,2173_Maroodi Jeex.png,Dam, , ,,,9.70183945507089,43.5738526918115,7440.896291,11793.82062,Irregular,No,No,No,Good,Agriculture
+2174,,2174_Maroodi Jeex.png,Dam, , ,,,9.69791488017239,43.5704433376459,1993.695156,3160.006823,Irregular,No,No,No,Nonexistent,Agriculture
+2180,,2180_Maroodi Jeex.png,Dam, , ,,,9.68516924657948,43.9083342099858,5841.880904,9259.381232,Irregular,No,No,No,Poor,Agriculture
+2181,,2181_Maroodi Jeex.png,Dam, , ,,,9.69850702781829,43.9113664192785,3322.873522,5266.754533,Irregular,No,No,No,Poor,Agriculture
+2182,,2182_Maroodi Jeex.png,Dam, , ,,,9.68410769073945,43.9478196170098,6074.043223,9627.358508,Irregular,No,No,No,Poor,Mix-Use
+2183,,2183_Maroodi Jeex.png,Dam, , ,,,9.66622715997928,43.8602641208614,843.2829988,1336.603553,Irregular,Yes,Yes,Yes,Good,Agriculture
+2186,,2186_Maroodi Jeex.png,Dam, , ,,,9.68925578265053,43.7673800511572,2336.037607,3702.619607,Irregular,No,No,Yes,Poor,Agriculture
+2188,,2188_Unknown.png,Dam, , ,,,9.835016833339,43.253306726034,4372.467977,6930.361744,Irregular,No,No,No,Poor,Agriculture
+2189,,2189_Awdal.png,Dam, , ,,,9.84860275620341,43.2793096651891,3242.190587,5138.872081,Irregular,No,No,No,Poor,Agriculture
+2190,,2190_Awdal.png,Dam, , ,,,9.86272665155263,43.2961346745243,6966.575467,11042.02212,Irregular,No,No,Yes,Good,Agriculture
+2192,,2192_Maroodi Jeex.png,Dam, , ,,,9.79308187486964,43.3899495676021,5184.659364,8217.685092,Regular,No,No,No,Good,Agriculture
+2193,,2193_Maroodi Jeex.png,Dam, , ,,,9.76623483146499,43.4537386676979,5049.418068,8003.327638,Regular,No,No,No,Poor,Mix-Use
+2194,,2194_Awdal.png,Dam, , ,,,9.88171943603187,43.2692351828494,3074.354028,4872.851135,Irregular,No,No,No,Poor,Agriculture
+2195,,2195_Awdal.png,Dam, , ,,,9.88415518575991,43.2674478460081,3026.667385,4797.267806,Irregular,No,No,No,Poor,Rangeland
+2196,,2196_Awdal.png,Dam, , ,,,9.88161883763904,43.2667329204417,694.9472241,1101.49135,Irregular,No,No,No,Poor,Agriculture
+2197,,2197_Awdal.png,Dam, , ,,,9.97629102216482,43.1609830235289,1702.213857,2698.008964,Irregular,No,No,No,Poor,Agriculture
+2198,,2198_Awdal.png,Dam, , ,,,10.100714962901,43.0047633322609,3522.258794,5582.780188,Irregular,No,No,No,Poor,Rangeland
+2199,,2199_Sool.png,Dam, , ,,,8.49698743667158,48.2700899190207,1866.709884,2958.735166,Irregular,No,No,No,Poor,Rangeland
+2200,,2200_Sool.png,Dam, , ,,,8.48814075226855,47.3903319850371,69493.58023,110147.3247,Irregular,No,No,No,Poor,Rangeland
+2201,,2201_Sool.png,Dam, , ,,,8.51718626024389,47.3166675394037,1884.944082,2987.636371,Irregular,No,No,Yes,Nonexistent,Rangeland
+2203,,2203_Maroodi Jeex.png,Dam, , ,,,9.61581161194493,43.2998564888785,3789.920598,6007.024148,Regular,No,No,No,Poor,Agriculture
+2274,,2274_Sanaag.png,Dam, , ,,,10.2242435472209,48.289360708204,2228.712959,3532.510039,Regular,No,Yes,No,Poor,Rangeland
+2275,,2275_Sanaag.png,Dam, , ,,,10.0020315464219,48.0872612737011,999.6902451,1584.509038,Irregular,No,No,No,Nonexistent,Rangeland
+2543,,2543_Togdheer.png,Dam, , ,,,8.71097872671221,45.7412498755184,35792.94969,56731.82525,Irregular,No,No,No,Nonexistent,Agriculture
+2556,,2556_Togdheer.png,Dam, , ,,,8.70037881277306,45.7016684375404,84203.63248,133462.7575,Irregular,No,No,No,Nonexistent,Rangeland
+2719,,2719_Togdheer.png,Dam, , ,,,8.88789281927459,45.5626688256023,20523.60321,32529.91109,Irregular,No,No,No,Poor,Rangeland
+2897,,2897_Togdheer.png,Dam, , ,,,9.3639309111693,45.5233495450264,5895.890604,9344.986607,Regular,No,No,No,Poor,Rangeland
+2899,,2899_Togdheer.png,Dam, , ,,,9.49112276251759,45.5663885126799,6256.928855,9917.232235,Irregular,No,No,No,Nonexistent,Urban
+2900,,2900_Togdheer.png,Dam, , ,,,9.49062072423239,45.5606646256041,3353.729498,5315.661255,Irregular,No,No,No,Nonexistent,Urban
+2901,,2901_Togdheer.png,Dam, , ,,,9.48799780111028,45.4319037339957,7582.557941,12018.35434,Irregular,No,No,No,Nonexistent,Rangeland
+2902,,2902_Togdheer.png,Dam, , ,,,9.50751563164124,45.426395166691,4554.793845,7219.348245,Irregular,No,No,No,Nonexistent,Rangeland
+2914,,2914_Togdheer.png,Dam, , ,,,9.51436517450599,45.582394771314,4491.359125,7118.804214,Regular,No,No,No,Poor,Urban
+2917,,2917_Togdheer.png,Dam, , ,,,9.2751568406618,45.2941517798734,4421.812079,7008.572145,Regular,Yes,Yes,Yes,Poor,Rangeland
+2926,,2926_Togdheer.png,Dam, , ,,,9.35747590899487,45.1605517438173,5744.98966,9105.80861,Irregular,Yes,No,Yes,Poor,Rangeland
+2936,,2936_Togdheer.png,Dam, , ,,,9.14186402280656,45.1625324801032,2578.402832,4086.768489,Regular,No,No,No,Nonexistent,Rangeland
+2941,,2941_Togdheer.png,Dam, , ,,,9.13131819685163,45.1687475474289,2508.734781,3976.344628,Regular,No,No,No,Nonexistent,Rangeland
+2943,,2943_Togdheer.png,Dam, , ,,,9.42548258073922,45.069149057633,5355.749737,8488.863333,Irregular,Yes,No,No,Poor,Rangeland
+2946,,2946_Togdheer.png,Dam, , ,,,9.51920265769651,44.8781472334679,5367.42744,8507.372492,Irregular,No,No,No,Poor,Rangeland
+2973,,2973_Maroodi Jeex.png,Dam, , ,,,9.40381551466895,44.5713695998899,33320.38452,52812.80947,Regular,No,No,No,Poor,Rangeland
+2974,,2974_Maroodi Jeex.png,Dam, , ,,,9.42784015904349,44.4992229100055,2129.004256,3374.471746,Irregular,No,No,No,Poor,Rangeland
+2975,,2975_Maroodi Jeex.png,Dam, , ,,,9.58006485060884,44.3959848549513,31628.99835,50131.96239,Irregular,No,No,No,Poor,Rangeland
+2978,,2978_Maroodi Jeex.png,Dam, , ,,,9.55223397279825,44.3520952502,1691.683773,2681.318781,Regular,Yes,Yes,No,Poor,Agriculture
+2979,,2979_Maroodi Jeex.png,Dam, , ,,,9.53900878093311,44.3071199110646,2728.248492,4324.27386,Irregular,No,No,No,Nonexistent,Rangeland
+2983,,2983_Maroodi Jeex.png,Dam, , ,,,9.55532696004914,44.2400316431979,6431.753093,10194.32865,Irregular,No,No,No,Poor,Rangeland
+2986,,2986_Maroodi Jeex.png,Dam, , ,,,9.56052024148579,44.1093496936533,40507.38818,64204.21026,Irregular,No,No,No,Poor,Urban
+3054,,3054_Sool.png,Dam, , ,,,8.92593689747575,46.6157293629366,6611.265975,10478.85657,Irregular,No,No,No,Poor,Rangeland
+3056,,3056_Sool.png,Dam, , ,,,8.9313515220754,46.6154071825295,7382.652705,11701.50454,Regular,No,No,No,Poor,Urban
+3057,,3057_Sool.png,Dam, , ,,,8.94229367284476,46.4391411142474,5285.890232,8378.136018,Irregular,Yes,Yes,Yes,Poor,Rangeland
+3058,,3058_Sool.png,Dam, , ,,,8.94079005415339,46.436368061974,12882.15635,20418.21781,Regular,No,No,No,Nonexistent,Rangeland
+3059,,3059_Togdheer.png,Dam, , ,,,9.38241510967151,45.7460594355455,15280.11316,24218.97936,Regular,No,No,Yes,Nonexistent,Rangeland
+3060,,3060_Togdheer.png,Dam, , ,,,9.38466979799738,45.7460058747143,22076.8243,34991.76651,Regular,No,No,Unsure,Nonexistent,Rangeland
+3061,,3061_Togdheer.png,Dam, , ,,,9.39246208772297,45.7371287043916,14404.31255,22830.83538,Irregular,No,No,Yes,Poor,Rangeland
+3062,,3062_Togdheer.png,Dam, , ,,,9.39141096270109,45.7367301093183,7639.147903,12108.04943,Irregular,No,No,Yes,Nonexistent,Rangeland
+3063,,3063_Sool.png,Dam, , ,,,9.27811984548091,46.2673591991937,2711.116509,4297.119667,Regular,No,No,Yes,Poor,Rangeland
+3064,,3064_Sool.png,Dam, , ,,,9.27177753932655,46.3813141044783,3835.215698,6078.816881,Irregular,No,No,No,Nonexistent,Rangeland
+3089,,3089_Togdheer.png,Dam, , ,,,8.47410581183071,45.5976332271929,7713.041755,12225.17118,Regular,Yes,Yes,No,Poor,Rangeland
+3134,,3134_Sanaag.png,Dam, , ,,,10.7345033501645,47.2955744279435,2075.85739,3290.233963,Regular,Yes,Yes,Yes,Poor,Rangeland
+3141,,3141_Sahil.png,Dam, , ,,,9.91121177744311,45.5782521299984,3650.832936,5786.570204,Regular,Yes,Yes,Yes,Good,Rangeland
+3151,,3151_Maroodi Jeex.png,Dam, , ,,,9.37483050680493,43.636957249672,2247.157426,3561.74452,Irregular,No,No,No,Nonexistent,Agriculture
+3171,,3171_Maroodi Jeex.png,Dam, , ,,,9.40167609804365,44.0134722637278,5408.847193,8573.022801,Irregular,No,No,Yes,Poor,Agriculture
+3173,,3173_Maroodi Jeex.png,Dam, , ,,,9.66491455547175,44.0192767421161,5151.209616,8164.667241,Irregular,No,No,Yes,Nonexistent,Agriculture
+3179,,3179_Maroodi Jeex.png,Dam, , ,,,9.59728545766318,43.7185559434388,11260.25201,17847.49944,Irregular,No,No,No,Nonexistent,Agriculture
+3180,,3180_Maroodi Jeex.png,Dam, , ,,,9.59500368852665,43.7168625410981,2108.219653,3341.52815,Irregular,No,No,No,Nonexistent,Agriculture
+3200,,3200_Maroodi Jeex.png,Dam, , ,,,9.56021990775408,43.7430216628385,4658.317433,7383.433132,Irregular,No,No,No,Poor,Agriculture
+3588,,3588_Unknown.png,Dam, , ,,,9.33026128282871,43.6567864084971,11894.07842,18852.11429,Regular,No,No,No,Poor,Agriculture

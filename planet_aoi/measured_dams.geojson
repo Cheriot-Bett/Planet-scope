@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Boodhley"},"geometry":{"type":"Point","coordinates":[45.5704217,9.8006883]}},
+{"type":"Feature","properties":{"name":"Sabowanaag"},"geometry":{"type":"Point","coordinates":[44.5725482,9.0415914]}},
+{"type":"Feature","properties":{"name":"Bali_Case"},"geometry":{"type":"Point","coordinates":[44.0808535,9.1632056]}}]}

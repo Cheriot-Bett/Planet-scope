@@ -1,0 +1,29 @@
+# Data: PlanetScope imagery is licensed and cannot be redistributed; the rest is re-downloadable.
+# Only the published tables in data/ are tracked.
+data/*
+!data/inventory_dams.csv
+!data/study_sites.csv
+!data/basin_dimensions.csv
+!data/illinta_field.csv
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.pth.tar
+
+# Original Pharo Foundation workbooks and reports (published data are the CSVs in data/)
+*.xlsx
+*.xls
+Dimensions/
+
+# Credentials (scripts read ~/.netrc and ~/.planet_api_key, never files in the repo)
+.netrc
+*.key
+.env
+
+# Environment and OS
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store

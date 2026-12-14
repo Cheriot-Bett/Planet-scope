@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "Dam_9", "lat": 10.04522, "lon": 43.06775}, "geometry": {"type": "Polygon", "coordinates": [[[43.060908, 10.038437], [43.074592, 10.038437], [43.074592, 10.052003], [43.060908, 10.052003], [43.060908, 10.038437]]]}}]}
