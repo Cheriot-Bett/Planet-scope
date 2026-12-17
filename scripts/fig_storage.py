@@ -40,5 +40,6 @@ for ax, s in zip(axs[7:9], ["Qolujeed_4", "Dam_9"]):
     ax.plot(d.date, d.area_main_m2.rolling(3, center=True, min_periods=1).median(), "-", color="tab:green", lw=1.3)
     ax.set_title(f"{s.replace('_', ' #')} (water area; no design geometry)", fontsize=10); ax.set_ylabel("area (m²)"); ax.grid(alpha=.3)
 axs[9].axis("off")
+axs[7].tick_params(axis="x", labelbottom=True)   # dates under the right column too
 fig.tight_layout(); fig.savefig(ROOT / "outputs/figures/fig_storage_timeseries.png", dpi=170)
 summ = pd.DataFrame(rows); summ.to_csv(ROOT / "outputs/volumes/storage_summary.csv", index=False); print(summ.to_string(index=False))

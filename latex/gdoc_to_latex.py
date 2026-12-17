@@ -9,7 +9,7 @@ HERE = Path(__file__).resolve().parent; FIGSRC = HERE.parent / "outputs/figures"
 FIGS = {"1": "fig1_study_area.png", "2": "fig_example_masks.png", "3": "fig_illinta_validation.png", "4": "fig_shansha_photo_ndwi_labelled.png",
         "5": "fig_shansha_flood_wide.png", "6": "fig_shansha_riverscope_labelled.png", "7": "fig_explain_occlusion.png",
         "8": "fig_storage_timeseries.png", "9": "fig_swot_test.png", "10": "fig_s2_confirm.png",
-        "11": "fig8_measured_icesat2.png", "12": "fig10_method_matrix.png", "A1": "fig_icesat2_profiles.png", "A2": "fig_biyo_rehab.png"}
+        "11": "fig8_measured_icesat2.png", "12": "fig10_method_matrix.png", "A1": "fig_icesat2_profiles.png", "A2": "fig_swot_swaths_somaliland.png", "A3": "fig_biyo_rehab.png"}
 EQ = {"NDWI = (Green": r"\mathrm{NDWI}=\frac{\mathrm{Green}-\mathrm{NIR}}{\mathrm{Green}+\mathrm{NIR}}",
       "relative NDWI =": r"\begin{split}\text{relative NDWI}&=\mathrm{NDWI}(\text{pixel})-\operatorname{median}\mathrm{NDWI}(\text{soil ring})\\&\quad\text{(ring 250--700 m from the dam, same scene)}\end{split}",
       "h = (Lw": r"h=\frac{L_w-L_b}{2s}",

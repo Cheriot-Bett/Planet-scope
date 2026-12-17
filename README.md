@@ -61,7 +61,7 @@ Downloaded imagery and extracts go under `data/` (git-ignored apart from the pub
 
 **4. Independent checks**
 - Sentinel-2: `s2_fetch.py`, `s2_swir_check.py`, `s2_pixel_check.py`, `measured_s2.py`, `biyo_rehab_s2.py`
-- SWOT: `swot_extract.py`, `swot_timeseries.py`, `swot_test.py`
+- SWOT: `swot_extract.py`, `swot_timeseries.py`, `swot_test.py`; `swot_swath_coverage.py` maps the science-orbit swaths and the high-rate (HR) acquisition mask over Somaliland and lists each dam's passes (needs the AVISO swath shapefiles `sph_science_swath.zip`, `swot_science_hr_Aug2021-v05_shapefile_swath.zip`, `swot_science_hr_Aug2021-v05_shapefile_nadir.zip` and `swot_science_hr_Nov2024-v09-seasonal_swath_shapefile.zip`, unzipped into `data/swot_orbit/dl/`)
 - ICESat-2: `icesat2_fetch.py`, `icesat2_dams.py`, `icesat2_inventory.py`, `icesat2_measured.py`, `icesat2_sabowanaag_east.py`
 
 **5. Field-measured dams**
