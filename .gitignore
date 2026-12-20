@@ -5,6 +5,7 @@ data/*
 !data/study_sites.csv
 !data/basin_dimensions.csv
 !data/illinta_field.csv
+!data/chirps_daily.csv
 outputs/
 checkpoints/
 *.pt

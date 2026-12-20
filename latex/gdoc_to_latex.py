@@ -7,11 +7,18 @@ from pathlib import Path
 AUTHOR = "Dennis Cheruiyot"   # byline under the title in the Doc; skipped as body text below
 HERE = Path(__file__).resolve().parent; FIGSRC = HERE.parent / "outputs/figures"
 FIGS = {"1": "fig1_study_area.png", "2": "fig_example_masks.png", "3": "fig_illinta_validation.png", "4": "fig_shansha_photo_ndwi_labelled.png",
-        "5": "fig_shansha_flood_wide.png", "6": "fig_shansha_riverscope_labelled.png", "7": "fig_explain_occlusion.png",
-        "8": "fig_storage_timeseries.png", "9": "fig_swot_test.png", "10": "fig_s2_confirm.png",
-        "11": "fig8_measured_icesat2.png", "12": "fig10_method_matrix.png", "A1": "fig_icesat2_profiles.png", "A2": "fig_swot_swaths_somaliland.png", "A3": "fig_biyo_rehab.png"}
+        "5": "fig4_shansha_wide.png", "6": "fig_shansha_riverscope_labelled.png", "7": "fig_storage_timeseries.png", "8": "fig_swot_test.png",
+        "9": "fig_s2_confirm.png", "10": "fig8_measured_icesat2.png", "11": "fig10_method_matrix.png",
+        "A1": "fig_icesat2_profiles.png", "A2": "fig_swot_swaths_somaliland.png", "A3": "fig_biyo_rehab.png", "A4": "fig_explain_occlusion.png"}
+# Figures are set one column wide, as in the RiverScope paper; max height as a fraction of the text height (default 0.45).
+# Figures listed in WIDE span both columns.
+SIZE = {"fig_storage_timeseries.png": 0.62, "fig_s2_confirm.png": 0.55, "fig_example_masks.png": 0.5}
+WIDE = set()
 EQ = {"NDWI = (Green": r"\mathrm{NDWI}=\frac{\mathrm{Green}-\mathrm{NIR}}{\mathrm{Green}+\mathrm{NIR}}",
       "relative NDWI =": r"\begin{split}\text{relative NDWI}&=\mathrm{NDWI}(\text{pixel})-\operatorname{median}\mathrm{NDWI}(\text{soil ring})\\&\quad\text{(ring 250--700 m from the dam, same scene)}\end{split}",
+      "S = 0.5p": r"\begin{split}S&=0.5\,p+0.5\,r,\\ r&=\min\!\Big(\max\!\Big(\tfrac{\text{relative NDWI}}{0.3},\,0\Big),\,1\Big)\end{split}",
+      "ST = max": r"\begin{split}S_T&=\max(S,\,t),\\ t&=\min\!\Big(\max\!\Big(0.5-\tfrac{\mathrm{NDVI}}{0.2},\,0\Big),\,1\Big),\\ \mathrm{NDVI}&=\tfrac{\mathrm{NIR}-\mathrm{red}}{\mathrm{NIR}+\mathrm{red}}\end{split}",
+      "F(k) =": r"k^{*}=\arg\max_{k}\sum_{i=1}^{k}\big(S_{T,i}-0.5\big),\qquad A=9\,k^{*}\ \mathrm{m}^2",
       "h = (Lw": r"h=\frac{L_w-L_b}{2s}",
       "V = h/6": r"V=\frac{h}{6}\left(L_w W_b+L_b W_w+2\,(L_b W_b+L_w W_w)\right)"}
 MATH = {"≥": r"$\geq$", "≤": r"$\leq$", "≈": r"$\approx$", "±": r"$\pm$", "×": r"$\times$", "÷": r"$\div$", "−": r"$-$",
@@ -99,8 +106,9 @@ for el in body:
         cap = re.sub(r"^\\textbf\{Figure " + k + r"\.\}\s*", "", cap)
         fn = next_fig or FIGS[k]; next_fig = None
         shutil.copy(FIGSRC / fn, HERE / "figures" / fn)
-        L += [r"\begin{figure*}[tp]", r"\centering", rf"\includegraphics[width=\textwidth,height=0.62\textheight,keepaspectratio]{{figures/{fn}}}",
-              rf"\caption{{{cap}}}\label{{fig:{k}}}", r"\end{figure*}", ""]
+        hgt = SIZE.get(fn, 0.45); env = "figure*" if fn in WIDE else "figure"; wd = r"\textwidth" if fn in WIDE else r"\columnwidth"
+        L += [rf"\begin{{{env}}}[tbp]", r"\centering", rf"\includegraphics[width={wd},height={hgt}\textheight,keepaspectratio]{{figures/{fn}}}",
+              rf"\caption{{{cap}}}\label{{fig:{k}}}", rf"\end{{{env}}}", ""]
         if not txt.rstrip().endswith("."): cap_open, cap_key = len(L) - 3, k
         continue
     m = re.match(r"^Table (A?\d+)\.\s*", txt)
@@ -135,6 +143,13 @@ PRE = r"""\documentclass[letterpaper,10pt,twocolumn]{article}
 \setlength{\parindent}{1em}\setlength{\parskip}{0pt}
 \makeatletter\renewcommand{\maketitle}{\twocolumn[{\centering{\LARGE\bfseries\@title\par}\vspace{1em}{\large\@author\par}\vspace{1.5em}}]}\makeatother
 """
+# Figure 1 (study area): a full-width float can only appear on a later page than where it is defined, so define it at the
+# start of Section 2 to make it print beside Section 3 (Study Sites) instead of drifting into Methods.
+i1 = next((i for i, x in enumerate(L) if x.startswith(r"\caption{") and x.endswith(r"\label{fig:1}")), None)
+if i1 is not None and L[i1 - 3].startswith(r"\begin{figure*}"):
+    blk = L[i1 - 3:i1 + 2]; del L[i1 - 3:i1 + 2]
+    j = next(i for i, x in enumerate(L) if x.startswith(r"\section{Related Work}"))
+    L[j + 1:j + 1] = blk
 src = PRE + "\n".join(L) + "\n\\end{document}\n"
 (HERE / "main.tex").write_text(src)
 print("wrote", HERE / "main.tex", len(src.split()), "tokens;", len(list((HERE / "figures").glob("*.png"))), "figures")

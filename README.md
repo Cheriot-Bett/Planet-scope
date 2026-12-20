@@ -13,6 +13,7 @@ Shared by the Pharo Foundation for this study.
 | `data/study_sites.csv` | Coordinates of the 13 study sites: seven Pharo hafirs, two inventory dams in the SWOT swath, three field-measured dams and the eastern Sabowanaag basin |
 | `data/basin_dimensions.csv` | Bed and top length and width and depth: design dimensions for the Pharo hafirs, measured dimensions (January 2026) for the three field-measured dams |
 | `data/illinta_field.csv` | Illinta field water-level record (top and bottom dimensions, depth, area and volume per reading), August 2022 to June 2024 |
+| `data/chirps_daily.csv` | CHIRPS v2.0 daily rainfall (Funk et al., 2015; ~5 km) at each of the nine dams, June 2023 to November 2026, from Google Earth Engine (`UCSB-CHG/CHIRPS/DAILY`); written by `rain_vs_fill.py` |
 | `data/inventory_dams.csv` | The Pharo Foundation inventory of 1,024 dams and hafirs in Somaliland: location, administrative area, outline area, inventory volume estimate (1.585 × area), shape, lining, silt trap, fence, embankment condition, land cover. Two privately owned dams named after individuals are anonymised (`Private dam <OID>`). |
 | `planet_aoi/*.geojson` | Site points used to search and clip imagery |
 | `config/sites.json` | Coordinates used by the SWOT, ICESat-2 and field-measured-dam scripts |
@@ -68,6 +69,7 @@ Downloaded imagery and extracts go under `data/` (git-ignored apart from the pub
 - `measured_quicklook.py`, `measured_check.py`, `measured_compare.py`, `combo_matrix.py`, `sabowanaag_east_check.py`
 
 **6. Figures**
+- Rainfall: `rain_vs_fill.py <gcloud project>` fetches CHIRPS daily rain at each basin centroid through Earth Engine (needs `earthengine-api` and an Earth Engine-enabled Google Cloud project; without a project it reuses `data/chirps_daily.csv`) and tests whether mapped fill events follow rain (`outputs/rain/`)
 - `fig_study_area.py`, `fig_example_masks.py`, `fig_illinta_validation.py`, `fig_shansha_flood.py`, `fig4_shansha_wide.py`, `explain_riverscope.py` + `explain_occlusion.py`, `fig_storage.py`, `fig_s2_confirm.py`, `fig_measured_icesat2.py`, `fig_method_matrix.py`, `fig_sabowanaag_nov2024.py`, `fig_swot_geometry.py`, `fig_swot_pixel_width.py`
 
 Each script's docstring describes its inputs, method and outputs.
